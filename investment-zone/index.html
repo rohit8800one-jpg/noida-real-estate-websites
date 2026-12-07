@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investment Zone | Property Dealer in Noida</title>
+<meta name="description" content="Investment Zone — property dealer in Noida. Buy, sell or rent property with a local team.">
+<style>
+/* --- logo + header icons --- */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:#fff;z-index:50;border-bottom:1px solid #e5e7eb}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;max-width:1080px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,#065f46,#059669);color:#fff;font-weight:800;font-size:16px;letter-spacing:.5px;flex:0 0 auto}
+.rlg-word{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.rlg-name{font-weight:800;font-size:17px;color:#111827;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rlg-sub{font-size:12px;color:#6b7280}
+.hdr-icons{display:flex;gap:8px;flex:0 0 auto}
+.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;flex:0 0 auto}
+.hdr-ic svg{width:16px;height:16px;fill:#fff;display:block}
+.hdr-call{background:#065f46}
+.hdr-wa{background:#25D366}
+nav{border-top:1px solid #f3f4f6}
+nav .wrap{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:10px 12px;font-size:14px;font-weight:600;color:#374151;border-radius:6px}
+nav a:hover{color:#065f46;background:#f9fafb}
+.hero{background:linear-gradient(135deg,#f3f4f6,#ffffff);padding:56px 0 48px}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#065f46;margin-bottom:12px}
+.hero h1{font-size:clamp(30px,5vw,44px);line-height:1.15;color:#111827;letter-spacing:-.5px}
+.lede{margin-top:14px;font-size:17px;color:#4b5563;max-width:640px}
+section{padding:52px 0}
+section h2{font-size:26px;color:#111827;margin-bottom:8px;letter-spacing:-.3px}
+.sec-sub{color:#6b7280;margin-bottom:24px;max-width:640px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid #e5e7eb;border-radius:14px;padding:24px;background:#fff}
+.card h3{font-size:18px;margin:10px 0 8px;color:#111827}
+.card p{font-size:14.5px;color:#4b5563}
+.card .ic{width:44px;height:44px;border-radius:10px;background:#065f46;display:flex;align-items:center;justify-content:center}
+.card .ic svg{width:22px;height:22px;fill:#fff}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{border:1px solid #d1d5db;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:#374151;background:#f9fafb}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{border-top:3px solid #065f46;padding-top:14px}
+.step b{display:block;font-size:15px;color:#111827;margin-bottom:4px}
+.step span.num{font-size:13px;font-weight:700;color:#065f46}
+.step p{font-size:14px;color:#4b5563}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.contact-info p{margin-bottom:10px;color:#4b5563;font-size:15px}
+.contact-info b{color:#111827}
+.rating{color:#92400e;font-weight:600;font-size:14px;margin-top:6px}
+form label{display:block;font-size:13px;font-weight:600;color:#374151;margin:12px 0 4px}
+form input,form select,form textarea{width:100%;border:1px solid #d1d5db;border-radius:8px;padding:10px 12px;font-size:15px;font-family:inherit}
+form textarea{min-height:90px;resize:vertical}
+.btn{display:inline-block;margin-top:16px;background:#065f46;color:#fff;border:0;border-radius:8px;padding:12px 22px;font-size:15px;font-weight:700;cursor:pointer}
+.btn:hover{opacity:.92}
+footer{background:#111827;color:#9ca3af;padding:32px 0;font-size:14px}
+footer b{color:#fff}
+footer p{margin-bottom:6px}
+@media(max-width:760px){.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}section{padding:40px 0}}
+@media(max-width:520px){.rlg-name{font-size:15px}.hero{padding:40px 0 34px}.steps{grid-template-columns:1fr}}
+
+.blog-sec{padding:56px 0}
+.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
+.blog-sec h2{font-size:30px;margin:8px 0 6px}
+.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
+.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
+.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#065f46 0%,#044432 100%)}
+.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.blog-body{padding:16px 16px 18px}
+.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
+.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
+.blog-meta{font-size:12px;opacity:.6}
+.blog-more{font-size:13px;font-weight:700;color:#065f46}
+
+.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
+.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
+.news-head span{font-weight:600;opacity:.55}
+.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
+.news-row:last-of-type{border-bottom:0}
+.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
+.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
+.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
+
+.card-link{display:block;text-decoration:none!important;color:inherit!important}
+.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#065f46}
+/* --- hero dark premium (variant A) --- */
+.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
+ background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
+ linear-gradient(160deg,#022a1f 0%,#065f46 58%,#065f46 100%);color:#fff}
+.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
+.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
+.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
+ text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
+ border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
+.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
+.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
+.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
+ background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
+ padding:9px 14px;border-radius:999px}
+.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#065f46;font-weight:800;
+ font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
+@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
+/* --- named logo image --- */
+.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
+@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+</head>
+<body id="top">
+<header>
+<div class="head-in">
+<a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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YFlrSItwo0YmWplxfMo981D5zve79PiI856jeM4lqs8fICqsTDy1uPXx6vV8hJT4YWborOJGeipmAAYv1UBiQZLDNl+jtIcL5M3xAang7K0sKHsHSi0opNJerY+4o6l4Bvjto5aVYOmArAjou8yt10WGDmRJ790sdad9TPiD1ftTkGPcXSKt5wpHM06b2kAu3ph5oh7jTht5jiqIIfPf7XW9AEKx9roGyegNGW/E97XvS4rG97Cu/Jme1w91Ez9t2FI/oDjfKBmR3R28BmMzzf5MMpBDnuW6qHyxpvXDV6UgDXXAxIBnOH0WWdzsspY6aGRsvFR71AmedSm6XD7evmGnx7GajeZkNljzXqiY0iMTnwZzBGY6TYZHPa0Chy9zXrBNeBDH9UYwN6cFAwtDywXOVmqrbsjZyRRuge/47inV/EL60nFmCDO8vLL1GcA5Lf8qMYpn4qKuoBAVyovBr8i4VJlwtYAwdtl0Nnb0hEaS/h53U9PG6+gCuLwqYiDz30sBFk0hfKHF6USDszophQhELLpfeBlxZCu2OfzXnHKW41wgySTxEvw8JdXTQtUYnZixeLe73hdKtKko11rfBjkl97O/h5+9A813w6of9M49fFFizNNf1BcA87z6yvJLTLElolIIDznttjWcUqJGK+r9xkWydBGe+JixSt4mhmTgobpgR4w9+aBDtJisOG47junB9AeKugxDfK/QVOZHvpF6APWHqlfwYfV+BYL7KLm626DHl7G+3CVKALTtrqbLU36jcv9o8WqoFqbcSzweqgYJ+eC/NOSGdhkfykdPQU/3++RPSognHsrwwbiiiuVEakqdSWXWjOa2jvXXC5JHSANgAAAAANMTBSAIAAAA" alt="Investment Zone logo"></a>
+<span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919871969056" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919871969056" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
+</div>
+<nav><div class="wrap"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div><a href="#insights">Insights</a></nav>
+</header>
+<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><p class="hero-pill">Property Dealer &middot; Noida</p><h1>Investment Zone</h1><p class="hero-lede">Buy, sell or rent property in Noida with a local team that knows the area. Tell us what you are looking for and we will help you find the right match.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
+<section id="about">
+<div class="wrap">
+<h2>About Investment Zone</h2>
+<p class="sec-sub">Investment Zone is a property dealership based in Noida, working with buyers, sellers and tenants on residential and commercial property. The office is at Sector 18, 701, Noida, 201301.</p>
+<p class="sec-sub">Share your requirement through the enquiry form below and the team will get back to you.</p>
+</div>
+</section>
+<section id="services" style="background:#f9fafb">
+<div class="wrap">
+<h2>Services</h2>
+<p class="sec-sub">Three straightforward services — pick the one that fits your need.</p>
+<div class="cards">
+<a class="card-link" href="buy.html"><div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></span><h3>Buy a Property</h3><p>Looking to buy a home, plot or office space in Noida? Share your budget and preferred location and we will shortlist options for you.</p><span class="card-more">Learn more &rarr;</span></div></a>
+<a class="card-link" href="sell.html"><div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v2h18V5L12 1zM5 9v11h4v-5h6v5h4V9H5z"/></svg></span><h3>Sell Your Property</h3><p>Want to sell your property in Noida? Send the details through the enquiry form and we will help you reach genuine buyers.</p><span class="card-more">Learn more &rarr;</span></div></a>
+<a class="card-link" href="rent.html"><div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M17 1H7c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm0 18H7V5h10v14zM11 15h2v2h-2z"/></svg></span><h3>Rent &amp; Lease</h3><p>Looking for a home or office on rent in Noida? Tell us your requirement and we will share suitable rental options.</p><span class="card-more">Learn more &rarr;</span></div></a>
+</div>
+</div>
+</section>
+<section id="areas">
+<div class="wrap">
+<h2>Areas Served</h2>
+<p class="sec-sub">Investment Zone works across these areas.</p>
+<div class="chips"><span class="chip">Noida</span><span class="chip">Greater Noida</span><span class="chip">Noida Extension</span><span class="chip">Delhi NCR</span></div>
+</div>
+</section>
+<section id="how" style="background:#f9fafb">
+<div class="wrap">
+<h2>How It Works</h2>
+<p class="sec-sub">A simple process, start to finish.</p>
+<div class="steps">
+<div class="step"><span class="num">Step 1</span><b>Share your requirement</b><p>Send your budget, location and property type through the enquiry form.</p></div>
+<div class="step"><span class="num">Step 2</span><b>Get shortlisted options</b><p>The team shares properties that match what you asked for.</p></div>
+<div class="step"><span class="num">Step 3</span><b>Visit and decide</b><p>Visit the shortlisted properties and pick the one that suits you.</p></div>
+<div class="step"><span class="num">Step 4</span><b>Close with support</b><p>Documentation and closure support through the process.</p></div>
+</div>
+</div>
+</section>
+
+<section class="blog-sec" id="insights"><div class="wrap">
+<div class="blog-eyebrow">Insights &amp; News</div>
+<h2>Insights &amp; News</h2>
+<p class="blog-sub">Practical guides and market updates from Investment Zone — written for buyers and sellers in Noida.</p>
+<div class="blog-grid">
+<a class="blog-card" href="blog/selling-property-checklist.html">
+<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
+<div class="blog-body"><h3>Selling a Property in Noida? A Practical Checklist</h3>
+<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
+<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
+<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
+<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
+<div class="blog-body"><h3>Renting vs Buying in Noida NCR: How to Decide</h3>
+<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
+<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
+<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/buying-first-home-area.html">
+<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
+<div class="blog-body"><h3>Buying Your First Home in Noida: A Simple Guide</h3>
+<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
+<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
+<div class="blog-more">Read article &rarr;</div></div></a>
+</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Delhi NCR</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPbU94UVZYWDQ0V2NDTTBETmNPX0NkQ1NIeXZKV3JpRldOVHN3eDM0YkFvaV9neVpVcHFZMWpqRVd5TVRFdERWRFdjQ0x1aHNlR2Z0VzlnNi1DQkhORXd6MHcxMnliX2Y3TE9zNjMyc3BkLXJvaS1TamJsS3hTWEwxaXFtazN0VDjSAYcBQVVfeXFMT21PeFFWWFg0NFdjQ00wRE5jT19DZENTSHl2SldyaUZXTlRzd3gzNGJBb2lfZ3laVXBxWTFqakVXeU1URXREVkRXY0NMdWhzZUdmdFc5ZzYtQ0JITkV3ejB3MTJ5Yl9mN0xPczYzMnNwZC1yb2ktU2pibEt4U1hMMWlxbWszdFQ4?oc=5" target="_blank" rel="noopener"><span class="news-title">Ahuja Residences Launches 37-Room Hotel in Greater Noida</span><span class="news-meta">SMEStreet &middot; 7 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVy1XR1ZnYXhBcElqV3Z5b05BdG96M2dYX1FRaktQZklGTFFiRW9WTVdSRVQwbk1MdVVPT3JfWXA2UHJDeFVJNUpldllDSUxXaUlxMUVEOXV2ZUdmNGZCV0pVc19sS1cxNmlwWnVXbVVSdjI2c3VFXy1TVjlWRWw4aVZkTWFxMVlWT1RaSUFmSk9zNjB2S1JLTE1zSzZ0OGVjYjJDdHBpUTlZX2I3Y3g3N2M5SkVyRWJEVmpxOXdfNC1HSW0zdjdQbEc1Z2J5M1hWR3dOenRsS3Jnd3FLamFWeERqazFiOVJDdldablZn0gHzAUFVX3lxTE45TlFCR2VNZDBGajlvTElDTzNnNFpiMmRpeF9aS1FqZ1hiWWJDX19Qc3RFSFZkc052QzVnTHJKamRuUXhNdTRGWW5zQVBZblZyQkdncVEwR1RMdGk0MzdkcnJ3QjFCY0JCRDFkNkVxaTF4akcyS0tIQXlxSnJEZng2OWNpdm1Cem5YWGk2TURlUlNfQTRpN09KUm5aYnNIMmtkVlJyQ2U1SFNCMzJ0U2pQVVRyY0o5eXdYbEFWek5uVmRjaXIyVVA0MzlfZWhIclZZbEVKeThrSzZZTWpCQzBPOVlBeE5Qa2lSRW9vTWRMQmVhaw?oc=5" target="_blank" rel="noopener"><span class="news-title">Noida International Airport Fuels Real Estate Momentum; Imperia Structures’ The Sephyra Taps into Emerging Opportunities</span><span class="news-meta">TheWire.in &middot; 5 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMigwJBVV95cUxOQWFDWUtZeHVfVkt5UDZpbWxZV2V0VEZoVzlnUWFtdF8xUXJ0c05pZlBmODUyZDIyZEVDQ1VKU2hqWG9Ca3o5NldqSEg0X29kV0FqekNIZVNKUW5VQjBzcnpza3l4ZzR6Q0Nac2ZhTUpmZXJXaWE1bjRIbjc4bExnVFNLMDZkbDA0SkpHWTVKRWRGU0tmaXRrampvMjZRekF0ZC0ydmFBOVlPSEk3UFhaTUtjQklONzJ5aXhrNExZaWZEUWJLZXVzUXc4b01LaVlVa0pjRnBlNzJOV0dlTmpLMkt3d1lzaXhyanRpcWhLTzM1TWNDd3lUa1F3OTdYOVV3RHJZ0gGDAkFVX3lxTE5BYUNZS1l4dV9WS3lQNmltbFlXZXRURmhXOWdRYW10XzFRcnRzTmlmUGY4NTJkMjJkRUNDVUpTaGpYb0Jrejk2V2pISDRfb2RXQWp6Q0hlU0pRblVCMHNyenNreXhnNHpDQ1pzZmFNSmZlcldpYTVuNEhuNzhsTGdUU0swNmRsMDRKSkdZNUpFZEZTS2ZpdGtqam8yNlF6QXRkLTJ2YUE5WU9ISTdQWFpNS2NCSU43MnlpeGs0TFlpZkRRYktldXNRdzhvTUtpWVVrSmNGcGU3Mk5XR2VOaksyS3d3WXNpeHJqdGlxaEtPMzVNY0N3eVRrUXc5N1g5VXdEclk?oc=5" target="_blank" rel="noopener"><span class="news-title">Noida Expressway&#x27;s Transformation into a Destination for Luxury and Lifestyle-Led Living</span><span class="news-meta">Business Standard &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
+<section id="contact">
+<div class="wrap">
+<h2>Contact</h2>
+<p class="sec-sub">Send an enquiry — it opens on WhatsApp.</p>
+<div class="contact-grid">
+<div class="contact-info">
+<p><b>Office:</b> Sector 18, 701, Noida, 201301</p>
+<p><b>Phone:</b> +91 98719 69056</p>
+<p><b>Timings:</b> Call for timings</p>
+<p><b>Area:</b> Noida</p>
+</div>
+<form id="enq" onsubmit="return sendEnquiry(event)">
+<label for="fInterest">I want to</label>
+<select id="fInterest"><option>Buy a Property</option><option>Sell Your Property</option><option>Rent &amp; Lease</option></select>
+<label for="fName">Your name</label>
+<input id="fName" type="text" required placeholder="Full name">
+<label for="fPhone">Your phone</label>
+<input id="fPhone" type="tel" required placeholder="Mobile number">
+<label for="fMsg">Message</label>
+<textarea id="fMsg" placeholder="Budget, preferred location, property type..."></textarea>
+<button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+</form>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<p><b>Investment Zone</b> — Property dealer in Noida</p>
+<p>Sector 18, 701, Noida, 201301 &middot; +91 98719 69056</p>
+<p>&copy; 2026 Investment Zone. All rights reserved.</p>
+</div>
+</footer>
+<script>
+function sendEnquiry(e){e.preventDefault();var i=document.getElementById('fInterest').value;var n=document.getElementById('fName').value.trim();var p=document.getElementById('fPhone').value.trim();var m=document.getElementById('fMsg').value.trim();var msg='Hello Investment Zone, I am interested in '+i+'. Name: '+n+'. Phone: '+p+'.'+(m?' Message: '+m:'');window.open('https://wa.me/919871969056?text='+encodeURIComponent(msg),'_blank');return false;}
+</script>
+</body>
+</html>
