@@ -1,218 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mile Stone Propmart | Property Dealer in Sector 18, Noida</title>
-<meta name="description" content="Mile Stone Propmart — property dealer in Sector 18, Noida. Buy, sell and rent property in Noida.">
-<style>/* --- logo + header icons --- */
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
-a{text-decoration:none;color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{background:#fff;border-bottom:1px solid #e5e7eb;position:sticky;top:0;z-index:50}
-.head-in{max-width:1080px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;min-width:0}
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;color:#fff;font-weight:800;font-size:18px;letter-spacing:.5px;flex:0 0 auto;background:linear-gradient(135deg,#C2410C,#F97316)}
-.rlg-word{display:flex;flex-direction:column;line-height:1.2;min-width:0}
-.rlg-name{font-weight:800;font-size:17px;color:#111827;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:flex;gap:8px;margin-left:auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;flex:0 0 auto}
-.hdr-ic svg{width:16px;height:16px;fill:#fff}
-.hdr-call{background:#C2410C}
-.hdr-wa{background:#25D366}
-nav{background:#f9fafb;border-bottom:1px solid #e5e7eb}
-nav .wrap{display:flex;gap:24px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
-nav a{font-size:14px;font-weight:600;color:#374151}
-nav a:hover{color:#C2410C}
-.hero{background:linear-gradient(135deg,#C2410C,#F97316);color:#fff;padding:56px 0 60px}
-.kicker{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.4px}
-.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:16px 0 12px;max-width:640px}
-.lede{font-size:17px;opacity:.92;max-width:620px}
-.rating{margin-top:14px;font-size:14px;font-weight:600;background:rgba(255,255,255,.16);display:inline-block;padding:5px 12px;border-radius:999px}
-section{padding:52px 0}
-section h2{font-size:26px;margin-bottom:8px;color:#111827}
-.sec-sub{color:#6b7280;margin-bottom:28px;max-width:640px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{border:1px solid #e5e7eb;border-radius:14px;padding:24px;background:#fff}
-.card .ic{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#C2410C,#F97316);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
-.card .ic svg{width:22px;height:22px;fill:#fff}
-.card h3{font-size:18px;margin-bottom:8px;color:#111827}
-.card p{font-size:14.5px;color:#4b5563}
-.areas{display:flex;flex-wrap:wrap;gap:10px}
-.area-chip{border:1px solid #d1d5db;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;background:#f9fafb}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
-.step{border-top:3px solid #C2410C;padding-top:16px}
-.step b{display:block;font-size:15px;color:#111827;margin-bottom:6px}
-.step span{font-size:14px;color:#4b5563}
-.step .n{font-size:13px;font-weight:800;color:#C2410C;letter-spacing:1px}
-.contact-box{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
-.contact-info p{margin-bottom:10px;color:#374151}
-.contact-info .lbl{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#6b7280}
-form{display:grid;gap:12px}
-form label{font-size:14px;font-weight:600;color:#374151}
-form input,form select,form textarea{width:100%;border:1px solid #d1d5db;border-radius:8px;padding:11px 12px;font:inherit;font-size:15px}
-form textarea{min-height:96px;resize:vertical}
-.btn{background:linear-gradient(135deg,#C2410C,#F97316);color:#fff;border:none;border-radius:8px;padding:13px 20px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
-.btn:hover{opacity:.92}
-footer{background:#111827;color:#d1d5db;padding:32px 0;font-size:14px}
-footer b{color:#fff}
-@media(max-width:720px){
-.cards{grid-template-columns:1fr}
-.steps{grid-template-columns:1fr 1fr}
-.contact-box{grid-template-columns:1fr}
-.hero{padding:40px 0}
-section{padding:36px 0}
-}
-@media(max-width:480px){
-.steps{grid-template-columns:1fr}
-.rlg-name{font-size:15px}
-.head-in{gap:10px}
-}
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#C2410C 0%,#8b2e08 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#C2410C}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#C2410C}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#571d05 0%,#C2410C 58%,#C2410C 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#C2410C;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mile Stone Propmart — Homes in Sector 18, Noida</title>
+<meta name="description" content="Mile Stone Propmart, Sector 18, Noida. Noida homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-<header>
-<div class="head-in">
-<a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Mile Stone Propmart logo"></a>
-<span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+918468099989" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/918468099989" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
-</div>
-</header>
-<nav><div class="wrap"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div><a href="#insights">Insights</a></nav>
-<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><p class="hero-pill">Property Dealer &middot; Sector 18, Noida</p><h1>Mile Stone Propmart</h1><p class="hero-lede">Buy, sell and rent property in Sector 18, Noida — with local guidance from shortlisting to site visits and paperwork support.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
-<section id="about"><div class="wrap">
-<h2>About Us</h2>
-<p class="sec-sub">Mile Stone Propmart is a property dealer based at 308 Fourth Floor, D1, Js Arcade, D Block, Sector 18, Noida, 201301. We work with buyers, sellers and tenants across Sector 18, Noida, helping with property search, site visits and the steps that follow.</p>
-<p class="sec-sub">Call for timings.</p>
-</div></section>
-<section id="services"><div class="wrap">
-<h2>Our Services</h2>
-<p class="sec-sub">Three ways we work with you — whether you are buying your next home, selling one, or looking for a rental.</p>
-<div class="cards">
-<a class="card-link" href="buy.html"><div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/></svg></div><h3>Buy a Property</h3><p>Shortlisted homes and plots matched to your budget and location, with site visits arranged and paperwork support through the purchase.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="sell.html"><div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8L12 2z"/></svg></div><h3>Sell Your Property</h3><p>Fair pricing guidance, buyer outreach and visit coordination, with support through negotiation and documentation.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="rent.html"><div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-5 9H9v-2h6v2z"/></svg></div><h3>Rent &amp; Lease</h3><p>Rental homes and commercial spaces across Sector 18, Noida, with tenant verification and agreement support.</p><span class="card-more">Learn more &rarr;</span></div></a>
-</div>
-</div></section>
-<section id="areas"><div class="wrap">
-<h2>Areas We Serve</h2>
-<p class="sec-sub">We serve properties in and around:</p>
-<div class="areas"><span class="area-chip">Sector 18, Noida</span><span class="area-chip">Noida</span></div>
-</div></section>
-<section id="how"><div class="wrap">
-<h2>How It Works</h2>
-<p class="sec-sub">A simple four-step process from first enquiry to keys in hand.</p>
-<div class="steps">
-<div class="step"><span class="n">STEP 1</span><b>Share Your Requirement</b><span>Tell us your budget, location and what you are looking for.</span></div>
-<div class="step"><span class="n">STEP 2</span><b>Get a Shortlist</b><span>We share matching options for you to review.</span></div>
-<div class="step"><span class="n">STEP 3</span><b>Visit the Property</b><span>See the shortlisted properties in person with us.</span></div>
-<div class="step"><span class="n">STEP 4</span><b>Close the Deal</b><span>We support you through agreement and paperwork.</span></div>
-</div>
-</div></section>
+<body>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Mile Stone Propmart — written for buyers and sellers in Sector 18, Noida.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/selling-property-checklist.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
-<div class="blog-body"><h3>Selling a Property in Sector 18, Noida? A Practical Checklist</h3>
-<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
-<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Renting vs Buying in Noida NCR: How to Decide</h3>
-<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
-<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/buying-first-home-area.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Buying Your First Home in Sector 18, Noida: A Simple Guide</h3>
-<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
-<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Delhi NCR</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPbU94UVZYWDQ0V2NDTTBETmNPX0NkQ1NIeXZKV3JpRldOVHN3eDM0YkFvaV9neVpVcHFZMWpqRVd5TVRFdERWRFdjQ0x1aHNlR2Z0VzlnNi1DQkhORXd6MHcxMnliX2Y3TE9zNjMyc3BkLXJvaS1TamJsS3hTWEwxaXFtazN0VDjSAYcBQVVfeXFMT21PeFFWWFg0NFdjQ00wRE5jT19DZENTSHl2SldyaUZXTlRzd3gzNGJBb2lfZ3laVXBxWTFqakVXeU1URXREVkRXY0NMdWhzZUdmdFc5ZzYtQ0JITkV3ejB3MTJ5Yl9mN0xPczYzMnNwZC1yb2ktU2pibEt4U1hMMWlxbWszdFQ4?oc=5" target="_blank" rel="noopener"><span class="news-title">Ahuja Residences Launches 37-Room Hotel in Greater Noida</span><span class="news-meta">SMEStreet &middot; 7 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVy1XR1ZnYXhBcElqV3Z5b05BdG96M2dYX1FRaktQZklGTFFiRW9WTVdSRVQwbk1MdVVPT3JfWXA2UHJDeFVJNUpldllDSUxXaUlxMUVEOXV2ZUdmNGZCV0pVc19sS1cxNmlwWnVXbVVSdjI2c3VFXy1TVjlWRWw4aVZkTWFxMVlWT1RaSUFmSk9zNjB2S1JLTE1zSzZ0OGVjYjJDdHBpUTlZX2I3Y3g3N2M5SkVyRWJEVmpxOXdfNC1HSW0zdjdQbEc1Z2J5M1hWR3dOenRsS3Jnd3FLamFWeERqazFiOVJDdldablZn0gHzAUFVX3lxTE45TlFCR2VNZDBGajlvTElDTzNnNFpiMmRpeF9aS1FqZ1hiWWJDX19Qc3RFSFZkc052QzVnTHJKamRuUXhNdTRGWW5zQVBZblZyQkdncVEwR1RMdGk0MzdkcnJ3QjFCY0JCRDFkNkVxaTF4akcyS0tIQXlxSnJEZng2OWNpdm1Cem5YWGk2TURlUlNfQTRpN09KUm5aYnNIMmtkVlJyQ2U1SFNCMzJ0U2pQVVRyY0o5eXdYbEFWek5uVmRjaXIyVVA0MzlfZWhIclZZbEVKeThrSzZZTWpCQzBPOVlBeE5Qa2lSRW9vTWRMQmVhaw?oc=5" target="_blank" rel="noopener"><span class="news-title">Noida International Airport Fuels Real Estate Momentum; Imperia Structures’ The Sephyra Taps into Emerging Opportunities</span><span class="news-meta">TheWire.in &middot; 5 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMigwJBVV95cUxOQWFDWUtZeHVfVkt5UDZpbWxZV2V0VEZoVzlnUWFtdF8xUXJ0c05pZlBmODUyZDIyZEVDQ1VKU2hqWG9Ca3o5NldqSEg0X29kV0FqekNIZVNKUW5VQjBzcnpza3l4ZzR6Q0Nac2ZhTUpmZXJXaWE1bjRIbjc4bExnVFNLMDZkbDA0SkpHWTVKRWRGU0tmaXRrampvMjZRekF0ZC0ydmFBOVlPSEk3UFhaTUtjQklONzJ5aXhrNExZaWZEUWJLZXVzUXc4b01LaVlVa0pjRnBlNzJOV0dlTmpLMkt3d1lzaXhyanRpcWhLTzM1TWNDd3lUa1F3OTdYOVV3RHJZ0gGDAkFVX3lxTE5BYUNZS1l4dV9WS3lQNmltbFlXZXRURmhXOWdRYW10XzFRcnRzTmlmUGY4NTJkMjJkRUNDVUpTaGpYb0Jrejk2V2pISDRfb2RXQWp6Q0hlU0pRblVCMHNyenNreXhnNHpDQ1pzZmFNSmZlcldpYTVuNEhuNzhsTGdUU0swNmRsMDRKSkdZNUpFZEZTS2ZpdGtqam8yNlF6QXRkLTJ2YUE5WU9ISTdQWFpNS2NCSU43MnlpeGs0TFlpZkRRYktldXNRdzhvTUtpWVVrSmNGcGU3Mk5XR2VOaksyS3d3WXNpeHJqdGlxaEtPMzVNY0N3eVRrUXc5N1g5VXdEclk?oc=5" target="_blank" rel="noopener"><span class="news-title">Noida Expressway&#x27;s Transformation into a Destination for Luxury and Lifestyle-Led Living</span><span class="news-meta">Business Standard &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact"><div class="wrap">
-<h2>Contact Us</h2>
-<p class="sec-sub">Send an enquiry and we will get back to you.</p>
-<div class="contact-box">
-<div class="contact-info">
-<p><span class="lbl">Office</span><br>308 Fourth Floor, D1, Js Arcade, D Block, Sector 18, Noida, 201301</p>
-<p><span class="lbl">Phone</span><br>+91 84680 99989</p>
-<p><span class="lbl">Area</span><br>Sector 18, Noida</p>
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Mile Stone Propmart logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+918468099989" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/918468099989?text=Hello%20Mile%20Stone%20Propmart%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Noida_Sector_78-76_Skyline_night_view.jpg/1280px-Noida_Sector_78-76_Skyline_night_view.jpg" alt="Noida skyline at night" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Sector 18 · Noida</span>
+    <h1>Find your home in Noida</h1>
+    <p class="lede">Bungalows, floors and apartments in Noida&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Sector 18&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="trust-in">
+    <span><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4.3</b> &middot; 3 Google reviews</span>
+    <span><b>Noida</b> specialist</span>
+    <span><b>1 area</b> served</span>
 </div>
-<form id="enq">
-<label for="fName">Your Name</label>
-<input id="fName" name="name" type="text" required placeholder="Full name">
-<label for="fPhone">Phone Number</label>
-<input id="fPhone" name="phone" type="tel" required placeholder="Your mobile number">
-<label for="fInterest">I am interested in</label>
-<select id="fInterest" name="interest"><option>Buy a Property</option><option>Sell Your Property</option><option>Rent &amp; Lease</option></select>
-<label for="fMsg">Message</label>
-<textarea id="fMsg" name="message" placeholder="Your requirement (location, budget, property type)"></textarea>
-<button class="btn" type="submit">Send Enquiry on WhatsApp</button>
-</form>
 </div>
-</div></section>
-<footer><div class="wrap">
-<b>Mile Stone Propmart</b><br>308 Fourth Floor, D1, Js Arcade, D Block, Sector 18, Noida, 201301<br>Phone: +91 84680 99989<br>&copy; 2026 Mile Stone Propmart — Property Dealer, Sector 18, Noida.
-</div></footer>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Sector 18" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Sector 18</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918468099989?text=Hello%20Mile%20Stone%20Propmart%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Sector%2018%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Sector 18" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Sector 18</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918468099989?text=Hello%20Mile%20Stone%20Propmart%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Sector%2018%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Sector 18" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Sector 18</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918468099989?text=Hello%20Mile%20Stone%20Propmart%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Sector%2018%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Sector 18" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Sector 18</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918468099989?text=Hello%20Mile%20Stone%20Propmart%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Sector%2018%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Sector 18" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Sector 18</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918468099989?text=Hello%20Mile%20Stone%20Propmart%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Sector%2018%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Sector 18" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Sector 18</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918468099989?text=Hello%20Mile%20Stone%20Propmart%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Sector%2018%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Noida&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Sector 18</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Noida.</p>
+    <div class="grid">
+      <a class="icard" href="blog/selling-property-checklist.html"><span class="cat">Selling Guide</span><h3>Selling a Property in Sector 18, Noida? A Practical Checklist</h3><p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/renting-vs-buying-delhi-ncr.html"><span class="cat">Buying Guide</span><h3>Renting vs Buying in Noida NCR: How to Decide</h3><p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/buying-first-home-area.html"><span class="cat">Buying Guide</span><h3>Buying Your First Home in Sector 18, Noida: A Simple Guide</h3><p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> 308 Fourth Floor, D1, Js Arcade, D Block, Sector 18, Noida, 201301</p>
+        <p><b>Phone:</b> +91 84680 99989</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Mile Stone Propmart</b> &middot; Sector 18, Noida &middot; +91 84680 99989</footer>
+
+<a class="fab" href="https://wa.me/918468099989?text=Hello%20Mile%20Stone%20Propmart%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-document.getElementById('enq').addEventListener('submit',function(e){e.preventDefault();
-var interest=document.getElementById('fInterest').value;
-var name=document.getElementById('fName').value.trim();
-var phone=document.getElementById('fPhone').value.trim();
-var msg=document.getElementById('fMsg').value.trim();
-var text='Hello Mile Stone Propmart, I am interested in '+interest+'. Name: '+name+'. Phone: '+phone+'.'+(msg?' Message: '+msg:'');
-window.open('https://wa.me/918468099989?text='+encodeURIComponent(text),'_blank');});
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Mile Stone Propmart, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/918468099989?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>

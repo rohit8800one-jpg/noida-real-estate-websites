@@ -3,217 +3,175 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Goyal Associates | Property Dealer in Noida</title>
-<meta name="description" content="Goyal Associates — property dealer in Noida. Buy, sell or rent property with a local team.">
-<style>
-/* --- logo + header icons --- */
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;background:#fff;z-index:50;border-bottom:1px solid #e5e7eb}
-.head-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;max-width:1080px;margin:0 auto}
-.brand{display:flex;align-items:center;gap:10px;min-width:0}
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,#92400e,#d97706);color:#fff;font-weight:800;font-size:16px;letter-spacing:.5px;flex:0 0 auto}
-.rlg-word{display:flex;flex-direction:column;line-height:1.2;min-width:0}
-.rlg-name{font-weight:800;font-size:17px;color:#111827;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:flex;gap:8px;flex:0 0 auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;flex:0 0 auto}
-.hdr-ic svg{width:16px;height:16px;fill:#fff;display:block}
-.hdr-call{background:#92400e}
-.hdr-wa{background:#25D366}
-nav{border-top:1px solid #f3f4f6}
-nav .wrap{display:flex;gap:4px;flex-wrap:wrap}
-nav a{padding:10px 12px;font-size:14px;font-weight:600;color:#374151;border-radius:6px}
-nav a:hover{color:#92400e;background:#f9fafb}
-.hero{background:linear-gradient(135deg,#f3f4f6,#ffffff);padding:56px 0 48px}
-.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#92400e;margin-bottom:12px}
-.hero h1{font-size:clamp(30px,5vw,44px);line-height:1.15;color:#111827;letter-spacing:-.5px}
-.lede{margin-top:14px;font-size:17px;color:#4b5563;max-width:640px}
-section{padding:52px 0}
-section h2{font-size:26px;color:#111827;margin-bottom:8px;letter-spacing:-.3px}
-.sec-sub{color:#6b7280;margin-bottom:24px;max-width:640px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{border:1px solid #e5e7eb;border-radius:14px;padding:24px;background:#fff}
-.card h3{font-size:18px;margin:10px 0 8px;color:#111827}
-.card p{font-size:14.5px;color:#4b5563}
-.card .ic{width:44px;height:44px;border-radius:10px;background:#92400e;display:flex;align-items:center;justify-content:center}
-.card .ic svg{width:22px;height:22px;fill:#fff}
-.chips{display:flex;gap:10px;flex-wrap:wrap}
-.chip{border:1px solid #d1d5db;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:#374151;background:#f9fafb}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.step{border-top:3px solid #92400e;padding-top:14px}
-.step b{display:block;font-size:15px;color:#111827;margin-bottom:4px}
-.step span.num{font-size:13px;font-weight:700;color:#92400e}
-.step p{font-size:14px;color:#4b5563}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.contact-info p{margin-bottom:10px;color:#4b5563;font-size:15px}
-.contact-info b{color:#111827}
-.rating{color:#92400e;font-weight:600;font-size:14px;margin-top:6px}
-form label{display:block;font-size:13px;font-weight:600;color:#374151;margin:12px 0 4px}
-form input,form select,form textarea{width:100%;border:1px solid #d1d5db;border-radius:8px;padding:10px 12px;font-size:15px;font-family:inherit}
-form textarea{min-height:90px;resize:vertical}
-.btn{display:inline-block;margin-top:16px;background:#92400e;color:#fff;border:0;border-radius:8px;padding:12px 22px;font-size:15px;font-weight:700;cursor:pointer}
-.btn:hover{opacity:.92}
-footer{background:#111827;color:#9ca3af;padding:32px 0;font-size:14px}
-footer b{color:#fff}
-footer p{margin-bottom:6px}
-@media(max-width:760px){.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}section{padding:40px 0}}
-@media(max-width:520px){.rlg-name{font-size:15px}.hero{padding:40px 0 34px}.steps{grid-template-columns:1fr}}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#92400e 0%,#692e0a 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#92400e}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#92400e}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#411c06 0%,#92400e 58%,#92400e 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#92400e;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+<title>Goyal Associates — Homes in Noida</title>
+<meta name="description" content="Goyal Associates, Noida. Noida homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
+<body>
+
 <header>
-<div class="head-in">
-<a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Goyal Associates logo"></a>
-<span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919654098838" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919654098838" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
-</div>
-<nav><div class="wrap"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div><a href="#insights">Insights</a></nav>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Goyal Associates logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919654098838" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919654098838?text=Hello%20Goyal%20Associates%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
 </header>
-<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><p class="hero-pill">Property Dealer &middot; Noida</p><h1>Goyal Associates</h1><p class="hero-lede">Buy, sell or rent property in Noida with a local team that knows the area. Tell us what you are looking for and we will help you find the right match.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
-<section id="about">
-<div class="wrap">
-<h2>About Goyal Associates</h2>
-<p class="sec-sub">Goyal Associates is a property dealership based in Noida, working with buyers, sellers and tenants on residential and commercial property. The office is at First Floor, J-55, Office No., Near Gurudwara, Noida, 201301.</p>
-<p class="sec-sub">Share your requirement through the enquiry form below and the team will get back to you.</p>
-</div>
-</section>
-<section id="services" style="background:#f9fafb">
-<div class="wrap">
-<h2>Services</h2>
-<p class="sec-sub">Three straightforward services — pick the one that fits your need.</p>
-<div class="cards">
-<a class="card-link" href="buy.html"><div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></span><h3>Buy a Property</h3><p>Looking to buy a home, plot or office space in Noida? Share your budget and preferred location and we will shortlist options for you.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="sell.html"><div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v2h18V5L12 1zM5 9v11h4v-5h6v5h4V9H5z"/></svg></span><h3>Sell Your Property</h3><p>Want to sell your property in Noida? Send the details through the enquiry form and we will help you reach genuine buyers.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="rent.html"><div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M17 1H7c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm0 18H7V5h10v14zM11 15h2v2h-2z"/></svg></span><h3>Rent &amp; Lease</h3><p>Looking for a home or office on rent in Noida? Tell us your requirement and we will share suitable rental options.</p><span class="card-more">Learn more &rarr;</span></div></a>
-</div>
-</div>
-</section>
-<section id="areas">
-<div class="wrap">
-<h2>Areas Served</h2>
-<p class="sec-sub">Goyal Associates works across these areas.</p>
-<div class="chips"><span class="chip">Noida</span><span class="chip">Greater Noida</span><span class="chip">Noida Extension</span><span class="chip">Delhi NCR</span></div>
-</div>
-</section>
-<section id="how" style="background:#f9fafb">
-<div class="wrap">
-<h2>How It Works</h2>
-<p class="sec-sub">A simple process, start to finish.</p>
-<div class="steps">
-<div class="step"><span class="num">Step 1</span><b>Share your requirement</b><p>Send your budget, location and property type through the enquiry form.</p></div>
-<div class="step"><span class="num">Step 2</span><b>Get shortlisted options</b><p>The team shares properties that match what you asked for.</p></div>
-<div class="step"><span class="num">Step 3</span><b>Visit and decide</b><p>Visit the shortlisted properties and pick the one that suits you.</p></div>
-<div class="step"><span class="num">Step 4</span><b>Close with support</b><p>Documentation and closure support through the process.</p></div>
-</div>
-</div>
+
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Noida_Sector_78-76_Skyline_night_view.jpg/1280px-Noida_Sector_78-76_Skyline_night_view.jpg" alt="Noida skyline at night" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Noida</span>
+    <h1>Find your home in Noida</h1>
+    <p class="lede">Bungalows, floors and apartments in Noida&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Noida, Greater Noida, Noida Extension&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Goyal Associates — written for buyers and sellers in Noida.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/buying-first-home-area.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Buying Your First Home in Noida: A Simple Guide</h3>
-<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
-<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/selling-property-checklist.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
-<div class="blog-body"><h3>Selling a Property in Noida? A Practical Checklist</h3>
-<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
-<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Renting vs Buying in Noida NCR: How to Decide</h3>
-<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
-<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Delhi NCR</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPbU94UVZYWDQ0V2NDTTBETmNPX0NkQ1NIeXZKV3JpRldOVHN3eDM0YkFvaV9neVpVcHFZMWpqRVd5TVRFdERWRFdjQ0x1aHNlR2Z0VzlnNi1DQkhORXd6MHcxMnliX2Y3TE9zNjMyc3BkLXJvaS1TamJsS3hTWEwxaXFtazN0VDjSAYcBQVVfeXFMT21PeFFWWFg0NFdjQ00wRE5jT19DZENTSHl2SldyaUZXTlRzd3gzNGJBb2lfZ3laVXBxWTFqakVXeU1URXREVkRXY0NMdWhzZUdmdFc5ZzYtQ0JITkV3ejB3MTJ5Yl9mN0xPczYzMnNwZC1yb2ktU2pibEt4U1hMMWlxbWszdFQ4?oc=5" target="_blank" rel="noopener"><span class="news-title">Ahuja Residences Launches 37-Room Hotel in Greater Noida</span><span class="news-meta">SMEStreet &middot; 7 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVy1XR1ZnYXhBcElqV3Z5b05BdG96M2dYX1FRaktQZklGTFFiRW9WTVdSRVQwbk1MdVVPT3JfWXA2UHJDeFVJNUpldllDSUxXaUlxMUVEOXV2ZUdmNGZCV0pVc19sS1cxNmlwWnVXbVVSdjI2c3VFXy1TVjlWRWw4aVZkTWFxMVlWT1RaSUFmSk9zNjB2S1JLTE1zSzZ0OGVjYjJDdHBpUTlZX2I3Y3g3N2M5SkVyRWJEVmpxOXdfNC1HSW0zdjdQbEc1Z2J5M1hWR3dOenRsS3Jnd3FLamFWeERqazFiOVJDdldablZn0gHzAUFVX3lxTE45TlFCR2VNZDBGajlvTElDTzNnNFpiMmRpeF9aS1FqZ1hiWWJDX19Qc3RFSFZkc052QzVnTHJKamRuUXhNdTRGWW5zQVBZblZyQkdncVEwR1RMdGk0MzdkcnJ3QjFCY0JCRDFkNkVxaTF4akcyS0tIQXlxSnJEZng2OWNpdm1Cem5YWGk2TURlUlNfQTRpN09KUm5aYnNIMmtkVlJyQ2U1SFNCMzJ0U2pQVVRyY0o5eXdYbEFWek5uVmRjaXIyVVA0MzlfZWhIclZZbEVKeThrSzZZTWpCQzBPOVlBeE5Qa2lSRW9vTWRMQmVhaw?oc=5" target="_blank" rel="noopener"><span class="news-title">Noida International Airport Fuels Real Estate Momentum; Imperia Structures’ The Sephyra Taps into Emerging Opportunities</span><span class="news-meta">TheWire.in &middot; 5 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMigwJBVV95cUxOQWFDWUtZeHVfVkt5UDZpbWxZV2V0VEZoVzlnUWFtdF8xUXJ0c05pZlBmODUyZDIyZEVDQ1VKU2hqWG9Ca3o5NldqSEg0X29kV0FqekNIZVNKUW5VQjBzcnpza3l4ZzR6Q0Nac2ZhTUpmZXJXaWE1bjRIbjc4bExnVFNLMDZkbDA0SkpHWTVKRWRGU0tmaXRrampvMjZRekF0ZC0ydmFBOVlPSEk3UFhaTUtjQklONzJ5aXhrNExZaWZEUWJLZXVzUXc4b01LaVlVa0pjRnBlNzJOV0dlTmpLMkt3d1lzaXhyanRpcWhLTzM1TWNDd3lUa1F3OTdYOVV3RHJZ0gGDAkFVX3lxTE5BYUNZS1l4dV9WS3lQNmltbFlXZXRURmhXOWdRYW10XzFRcnRzTmlmUGY4NTJkMjJkRUNDVUpTaGpYb0Jrejk2V2pISDRfb2RXQWp6Q0hlU0pRblVCMHNyenNreXhnNHpDQ1pzZmFNSmZlcldpYTVuNEhuNzhsTGdUU0swNmRsMDRKSkdZNUpFZEZTS2ZpdGtqam8yNlF6QXRkLTJ2YUE5WU9ISTdQWFpNS2NCSU43MnlpeGs0TFlpZkRRYktldXNRdzhvTUtpWVVrSmNGcGU3Mk5XR2VOaksyS3d3WXNpeHJqdGlxaEtPMzVNY0N3eVRrUXc5N1g5VXdEclk?oc=5" target="_blank" rel="noopener"><span class="news-title">Noida Expressway&#x27;s Transformation into a Destination for Luxury and Lifestyle-Led Living</span><span class="news-meta">Business Standard &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact">
-<div class="wrap">
-<h2>Contact</h2>
-<p class="sec-sub">Send an enquiry — it opens on WhatsApp.</p>
-<div class="contact-grid">
-<div class="contact-info">
-<p><b>Office:</b> First Floor, J-55, Office No., Near Gurudwara, Noida, 201301</p>
-<p><b>Phone:</b> +91 96540 98838</p>
-<p><b>Timings:</b> Call for timings</p>
-<p><b>Area:</b> Noida</p>
-</div>
-<form id="enq" onsubmit="return sendEnquiry(event)">
-<label for="fInterest">I want to</label>
-<select id="fInterest"><option>Buy a Property</option><option>Sell Your Property</option><option>Rent &amp; Lease</option></select>
-<label for="fName">Your name</label>
-<input id="fName" type="text" required placeholder="Full name">
-<label for="fPhone">Your phone</label>
-<input id="fPhone" type="tel" required placeholder="Mobile number">
-<label for="fMsg">Message</label>
-<textarea id="fMsg" placeholder="Budget, preferred location, property type..."></textarea>
-<button class="btn" type="submit">Send Enquiry on WhatsApp</button>
-</form>
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Noida</b> specialist</span>
+    <span><b>4 areas</b> served</span>
 </div>
 </div>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Noida" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Noida</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919654098838?text=Hello%20Goyal%20Associates%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Noida%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Greater Noida" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Greater Noida</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919654098838?text=Hello%20Goyal%20Associates%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Greater%20Noida%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Noida Extension" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Noida Extension</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919654098838?text=Hello%20Goyal%20Associates%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Noida%20Extension%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Delhi NCR" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Delhi NCR</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919654098838?text=Hello%20Goyal%20Associates%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Delhi%20NCR%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Noida" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Noida</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919654098838?text=Hello%20Goyal%20Associates%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Noida%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Greater Noida" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Greater Noida</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919654098838?text=Hello%20Goyal%20Associates%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Greater%20Noida%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
 </section>
-<footer>
-<div class="wrap">
-<p><b>Goyal Associates</b> — Property dealer in Noida</p>
-<p>First Floor, J-55, Office No., Near Gurudwara, Noida, 201301 &middot; +91 96540 98838</p>
-<p>&copy; 2026 Goyal Associates. All rights reserved.</p>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Noida&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Noida</b></span>
+      <span class="chip"><b>Greater Noida</b></span>
+      <span class="chip"><b>Noida Extension</b></span>
+      <span class="chip"><b>Delhi NCR</b></span>
 </div>
-</footer>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Noida.</p>
+    <div class="grid">
+      <a class="icard" href="blog/buying-first-home-area.html"><span class="cat">Buying Guide</span><h3>Buying Your First Home in Noida: A Simple Guide</h3><p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/selling-property-checklist.html"><span class="cat">Selling Guide</span><h3>Selling a Property in Noida? A Practical Checklist</h3><p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/renting-vs-buying-delhi-ncr.html"><span class="cat">Buying Guide</span><h3>Renting vs Buying in Noida NCR: How to Decide</h3><p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> First Floor, J-55, Office No., Near Gurudwara, Noida, 201301</p>
+        <p><b>Phone:</b> +91 96540 98838</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Goyal Associates</b> &middot; Noida &middot; +91 96540 98838</footer>
+
+<a class="fab" href="https://wa.me/919654098838?text=Hello%20Goyal%20Associates%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-function sendEnquiry(e){e.preventDefault();var i=document.getElementById('fInterest').value;var n=document.getElementById('fName').value.trim();var p=document.getElementById('fPhone').value.trim();var m=document.getElementById('fMsg').value.trim();var msg='Hello Goyal Associates, I am interested in '+i+'. Name: '+n+'. Phone: '+p+'.'+(m?' Message: '+m:'');window.open('https://wa.me/919654098838?text='+encodeURIComponent(msg),'_blank');return false;}
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Goyal Associates, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919654098838?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>
