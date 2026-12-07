@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noida Property Liaisoning | Real Estate in Noida</title>
+<meta name="description" content="Noida Property Liaisoning — buy, sell and rent property in Noida. Call +91 98106 35841.">
+<style>/* --- logo + header icons --- */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
+a{text-decoration:none;color:inherit}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid #e5e7eb;position:sticky;top:0;background:#fff;z-index:10}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:10px;color:#fff;font-weight:800;font-size:17px;letter-spacing:.5px;flex:0 0 auto;background:linear-gradient(135deg,#155e75,#0891b2)}
+.rlg-word{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.rlg-name{font-weight:800;font-size:16px;color:#111827;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rlg-sub{font-size:12px;color:#6b7280}
+.hdr-icons{display:flex;gap:8px;margin-left:auto}
+.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;flex:0 0 auto}
+.hdr-call{background:#155e75}
+.hdr-wa{background:#25D366}
+nav{display:flex;gap:18px;font-size:14px;font-weight:600;color:#374151;flex-basis:100%}
+nav a:hover{color:#155e75}
+.hero{background:linear-gradient(135deg,#155e75,#0891b2);color:#fff;padding:56px 20px;text-align:center}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.hero h1{font-size:clamp(28px,6vw,44px);line-height:1.15;margin:16px auto 10px;max-width:720px}
+.hero p{max-width:620px;margin:0 auto;font-size:17px;opacity:.95}
+.wrap{max-width:960px;margin:0 auto;padding:48px 20px}
+h2{font-size:26px;margin-bottom:14px;color:#111827}
+.sec p{color:#4b5563;max-width:720px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:20px}
+.card{border:1px solid #e5e7eb;border-radius:14px;padding:22px;background:#f9fafb}
+.card h3{font-size:19px;margin-bottom:8px;color:#111827}
+.card p{font-size:15px;color:#4b5563}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chip{background:#eef2ff;border:1px solid #c7d2fe;color:#3730a3;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px;counter-reset:step}
+.step{border-top:3px solid #155e75;padding-top:14px}
+.step b{display:block;font-size:17px;margin-bottom:6px;color:#111827}
+.step p{font-size:15px;color:#4b5563}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:8px}
+.contact-info p{margin-bottom:10px;color:#4b5563}
+.contact-info b{color:#111827}
+form{display:flex;flex-direction:column;gap:12px}
+label{font-size:14px;font-weight:600;color:#374151}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:8px;font:inherit;font-size:15px}
+textarea{min-height:96px;resize:vertical}
+.btn{background:#155e75;color:#fff;border:0;padding:13px 20px;border-radius:8px;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.btn:hover{opacity:.92}
+footer{background:#111827;color:#9ca3af;padding:28px 20px;text-align:center;font-size:14px}
+footer b{color:#fff}
+@media(max-width:640px){.contact-grid{grid-template-columns:1fr}.wrap{padding:36px 16px}.hero{padding:44px 16px}nav{gap:14px;overflow-x:auto;white-space:nowrap}.rlg-name{font-size:15px}}
+
+.blog-sec{padding:56px 0}
+.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
+.blog-sec h2{font-size:30px;margin:8px 0 6px}
+.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
+.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
+.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#155e75 0%,#0f4354 100%)}
+.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.blog-body{padding:16px 16px 18px}
+.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
+.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
+.blog-meta{font-size:12px;opacity:.6}
+.blog-more{font-size:13px;font-weight:700;color:#155e75}
+
+.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
+.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
+.news-head span{font-weight:600;opacity:.55}
+.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
+.news-row:last-of-type{border-bottom:0}
+.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
+.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
+.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
+
+.card-link{display:block;text-decoration:none!important;color:inherit!important}
+.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#155e75}
+/* --- hero dark premium (variant A) --- */
+.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
+ background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
+ linear-gradient(160deg,#092a34 0%,#155e75 58%,#155e75 100%);color:#fff}
+.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
+.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
+.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
+ text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
+ border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
+.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
+.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
+.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
+ background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
+ padding:9px 14px;border-radius:999px}
+.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#155e75;font-weight:800;
+ font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
+@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
+/* --- named logo image --- */
+.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
+@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Noida Property Liaisoning logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919810635841" aria-label="Call"><svg viewBox="0 0 24 24" width="15" height="15" fill="#fff" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919810635841" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="15" height="15" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
+<nav><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a><a href="#insights">Insights</a></nav>
+</header>
+<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><p class="hero-pill">Real Estate &middot; Noida</p><h1>Noida Property Liaisoning</h1><p class="hero-lede">Helping you buy, sell and rent property in Noida — with clear guidance at every step.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
+<section class="wrap sec" id="about">
+<h2>About Us</h2>
+<p>Noida Property Liaisoning is a real estate agency based at E-30, Noida, 201303. We work with buyers, sellers and tenants across Noida, helping them find the right property and complete the process smoothly.</p>
+</section>
+<section class="wrap sec" id="services">
+<h2>Our Services</h2>
+<div class="cards">
+<a class="card-link" href="buy.html"><div class="card"><h3>Buy a Property</h3><p>Find homes and commercial spaces that match your budget and requirements, with help through site visits and paperwork.</p><span class="card-more">Learn more &rarr;</span></div></a>
+<a class="card-link" href="sell.html"><div class="card"><h3>Sell Your Property</h3><p>List your property with us and reach genuine buyers, with support on pricing, viewings and closing the deal.</p><span class="card-more">Learn more &rarr;</span></div></a>
+<a class="card-link" href="rent.html"><div class="card"><h3>Rent &amp; Lease</h3><p>Residential and commercial rentals, with clear terms and assistance from shortlisting to the rental agreement.</p><span class="card-more">Learn more &rarr;</span></div></a>
+</div>
+</section>
+<section class="wrap sec" id="areas">
+<h2>Areas We Serve</h2>
+<div class="chips"><span class="chip">Noida</span><span class="chip">Delhi NCR</span></div>
+</section>
+<section class="wrap sec" id="how">
+<h2>How It Works</h2>
+<div class="steps">
+<div class="step"><b>1. Tell us what you need</b><p>Share your requirement — buying, selling or renting — along with your budget and preferred location.</p></div>
+<div class="step"><b>2. Get matching options</b><p>We shortlist properties that fit your requirement and arrange site visits at your convenience.</p></div>
+<div class="step"><b>3. Visit and decide</b><p>Visit the shortlisted properties and compare them before making your decision.</p></div>
+<div class="step"><b>4. Complete the paperwork</b><p>We guide you through the agreement and documentation so the deal closes without confusion.</p></div>
+</div>
+</section>
+
+<section class="blog-sec" id="insights"><div class="wrap">
+<div class="blog-eyebrow">Insights &amp; News</div>
+<h2>Insights &amp; News</h2>
+<p class="blog-sub">Practical guides and market updates from Noida Property Liaisoning — written for buyers and sellers in Noida.</p>
+<div class="blog-grid">
+<a class="blog-card" href="blog/delhi-ncr-market-update.html">
+<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="blog-chip">Market Update</span></div>
+<div class="blog-body"><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3>
+<p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p>
+<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
+<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/home-loan-basics.html">
+<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Aurora_electronic_calculator_DT210_08.jpg/1280px-Aurora_electronic_calculator_DT210_08.jpg" alt="A calculator" loading="lazy" onerror="this.remove()"><span class="blog-chip">Finance</span></div>
+<div class="blog-body"><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3>
+<p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p>
+<div class="blog-meta">4 Dec 2026 &middot; 6 min read</div>
+<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/property-registration-delhi.html">
+<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing a legal contract" loading="lazy" onerror="this.remove()"><span class="blog-chip">Legal Guide</span></div>
+<div class="blog-body"><h3>Property Registration in Noida: Documents You Will Need</h3>
+<p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p>
+<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
+<div class="blog-more">Read article &rarr;</div></div></a>
+</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Delhi NCR</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPbU94UVZYWDQ0V2NDTTBETmNPX0NkQ1NIeXZKV3JpRldOVHN3eDM0YkFvaV9neVpVcHFZMWpqRVd5TVRFdERWRFdjQ0x1aHNlR2Z0VzlnNi1DQkhORXd6MHcxMnliX2Y3TE9zNjMyc3BkLXJvaS1TamJsS3hTWEwxaXFtazN0VDjSAYcBQVVfeXFMT21PeFFWWFg0NFdjQ00wRE5jT19DZENTSHl2SldyaUZXTlRzd3gzNGJBb2lfZ3laVXBxWTFqakVXeU1URXREVkRXY0NMdWhzZUdmdFc5ZzYtQ0JITkV3ejB3MTJ5Yl9mN0xPczYzMnNwZC1yb2ktU2pibEt4U1hMMWlxbWszdFQ4?oc=5" target="_blank" rel="noopener"><span class="news-title">Ahuja Residences Launches 37-Room Hotel in Greater Noida</span><span class="news-meta">SMEStreet &middot; 7 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVy1XR1ZnYXhBcElqV3Z5b05BdG96M2dYX1FRaktQZklGTFFiRW9WTVdSRVQwbk1MdVVPT3JfWXA2UHJDeFVJNUpldllDSUxXaUlxMUVEOXV2ZUdmNGZCV0pVc19sS1cxNmlwWnVXbVVSdjI2c3VFXy1TVjlWRWw4aVZkTWFxMVlWT1RaSUFmSk9zNjB2S1JLTE1zSzZ0OGVjYjJDdHBpUTlZX2I3Y3g3N2M5SkVyRWJEVmpxOXdfNC1HSW0zdjdQbEc1Z2J5M1hWR3dOenRsS3Jnd3FLamFWeERqazFiOVJDdldablZn0gHzAUFVX3lxTE45TlFCR2VNZDBGajlvTElDTzNnNFpiMmRpeF9aS1FqZ1hiWWJDX19Qc3RFSFZkc052QzVnTHJKamRuUXhNdTRGWW5zQVBZblZyQkdncVEwR1RMdGk0MzdkcnJ3QjFCY0JCRDFkNkVxaTF4akcyS0tIQXlxSnJEZng2OWNpdm1Cem5YWGk2TURlUlNfQTRpN09KUm5aYnNIMmtkVlJyQ2U1SFNCMzJ0U2pQVVRyY0o5eXdYbEFWek5uVmRjaXIyVVA0MzlfZWhIclZZbEVKeThrSzZZTWpCQzBPOVlBeE5Qa2lSRW9vTWRMQmVhaw?oc=5" target="_blank" rel="noopener"><span class="news-title">Noida International Airport Fuels Real Estate Momentum; Imperia Structures’ The Sephyra Taps into Emerging Opportunities</span><span class="news-meta">TheWire.in &middot; 5 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMigwJBVV95cUxOQWFDWUtZeHVfVkt5UDZpbWxZV2V0VEZoVzlnUWFtdF8xUXJ0c05pZlBmODUyZDIyZEVDQ1VKU2hqWG9Ca3o5NldqSEg0X29kV0FqekNIZVNKUW5VQjBzcnpza3l4ZzR6Q0Nac2ZhTUpmZXJXaWE1bjRIbjc4bExnVFNLMDZkbDA0SkpHWTVKRWRGU0tmaXRrampvMjZRekF0ZC0ydmFBOVlPSEk3UFhaTUtjQklONzJ5aXhrNExZaWZEUWJLZXVzUXc4b01LaVlVa0pjRnBlNzJOV0dlTmpLMkt3d1lzaXhyanRpcWhLTzM1TWNDd3lUa1F3OTdYOVV3RHJZ0gGDAkFVX3lxTE5BYUNZS1l4dV9WS3lQNmltbFlXZXRURmhXOWdRYW10XzFRcnRzTmlmUGY4NTJkMjJkRUNDVUpTaGpYb0Jrejk2V2pISDRfb2RXQWp6Q0hlU0pRblVCMHNyenNreXhnNHpDQ1pzZmFNSmZlcldpYTVuNEhuNzhsTGdUU0swNmRsMDRKSkdZNUpFZEZTS2ZpdGtqam8yNlF6QXRkLTJ2YUE5WU9ISTdQWFpNS2NCSU43MnlpeGs0TFlpZkRRYktldXNRdzhvTUtpWVVrSmNGcGU3Mk5XR2VOaksyS3d3WXNpeHJqdGlxaEtPMzVNY0N3eVRrUXc5N1g5VXdEclk?oc=5" target="_blank" rel="noopener"><span class="news-title">Noida Expressway&#x27;s Transformation into a Destination for Luxury and Lifestyle-Led Living</span><span class="news-meta">Business Standard &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
+<section class="wrap sec" id="contact">
+<h2>Contact Us</h2>
+<div class="contact-grid">
+<div class="contact-info">
+<p><b>Address</b><br>E-30, Noida, 201303</p>
+<p><b>Phone</b><br>+91 98106 35841</p>
+<p><b>Timings</b><br>Call for timings</p>
+</div>
+<form id="enq">
+<label for="fName">Your Name</label>
+<input id="fName" name="name" type="text" placeholder="Your full name" required>
+<label for="fPhone">Phone Number</label>
+<input id="fPhone" name="phone" type="tel" placeholder="Your phone number" required>
+<label for="fInterest">I am interested in</label>
+<select id="fInterest" name="interest"><option>Buying a property</option><option>Selling a property</option><option>Renting a property</option></select>
+<label for="fMsg">Message</label>
+<textarea id="fMsg" name="message" placeholder="Tell us about your requirement"></textarea>
+<button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+</form>
+</div>
+</section>
+<footer>
+<b>Noida Property Liaisoning</b><br>E-30, Noida, 201303 &middot; +91 98106 35841
+</footer>
+<script>
+document.getElementById('enq').addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('fName').value.trim(),p=document.getElementById('fPhone').value.trim(),
+i=document.getElementById('fInterest').value,m=document.getElementById('fMsg').value.trim();
+var text='Hi Noida Property Liaisoning, I am interested in '+i+'. Name: '+n+', Phone: '+p+(m?(', Message: '+m):'');
+window.open('https://wa.me/919810635841?text='+encodeURIComponent(text),'_blank');});
+</script>
+</body>
+</html>
