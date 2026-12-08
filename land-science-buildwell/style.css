@@ -183,3 +183,29 @@ a.thumb{display:block}
 .gthumb{height:52px}
 .more-grid{grid-template-columns:1fr}
 }
+
+/* --- interactive effects (sample) --- */
+/* 2. Liquid glass header: translucent + blur where supported, solid white fallback */
+header{background:rgba(255,255,255,.72);border-bottom:1px solid rgba(28,36,32,.08);box-shadow:0 1px 14px rgba(13,34,26,.07)}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  header{-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4)}
+}
+/* 1. Pond ripple canvas: fixed overlay, never intercepts input */
+.fx-ripple-canvas{position:fixed;inset:0;z-index:40;pointer-events:none}
+/* 3. Follow-text hero headline: letters lean toward the cursor */
+.hero h1 .ft-word{display:inline-block;white-space:nowrap}
+.hero h1 .ft-letter{display:inline-block;will-change:transform;transition:transform .35s cubic-bezier(.2,.7,.3,1)}
+/* 4. Photo trail: small floating copies of listing photos */
+.fx-trail{position:fixed;width:72px;height:72px;object-fit:cover;border-radius:10px;pointer-events:none;z-index:45;opacity:.92;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:opacity .6s ease,transform .6s ease}
+/* 5. Book-flip gallery: page-turn transition on .gal-slide */
+.gal-main{perspective:1200px}
+.gal-slide{transform-style:preserve-3d;-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:transform .6s cubic-bezier(.4,0,.2,1),opacity .6s ease;will-change:transform,opacity}
+.gal-slide.on{z-index:2}
+.gal-arrow{z-index:5}
+.gal-slide.flip-next{transform:rotateY(-150deg);opacity:0;transform-origin:left center;z-index:3}
+.gal-slide.flip-prev{transform:rotateY(150deg);opacity:0;transform-origin:right center;z-index:3}
+@media (prefers-reduced-motion:reduce){
+  .gal-slide{transition:none}
+  .hero h1 .ft-letter{transition:none}
+  .fx-trail{transition:none}
+}

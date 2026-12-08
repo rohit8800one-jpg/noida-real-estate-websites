@@ -172,5 +172,6 @@ function goSearch(){applyFilter();document.getElementById('listings').scrollInto
 function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
 function sendEnquiry(e){e.preventDefault();var t='Hello Property Broker in Noida, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919953439413?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
+<script src="effects.js"></script>
 </body>
 </html>
