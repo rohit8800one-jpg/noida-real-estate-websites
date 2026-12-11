@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#7E8C6F",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Home Is Where",
+   "line2": "Om Property dealer Takes You"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules."
+  }
+ ],
+ "client_display_name": "Om Property dealer",
+ "headline_variant": "H4",
+ "hero_weight_kb": 404,
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 99105 16490",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "The salary message",
+   "n": 1,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "First Salary"
+  },
+  {
+   "line": "Roommates and chaos",
+   "n": 2,
+   "portal": "window",
+   "title": "The Shared Room"
+  },
+  {
+   "line": "Where the furniture goes",
+   "n": 3,
+   "portal": "mirror in the show flat",
+   "title": "Imagining Home"
+  },
+  {
+   "line": "Proud parents, far away",
+   "n": 4,
+   "portal": "laptop screen",
+   "title": "Parents on the Call"
+  },
+  {
+   "line": "Own door, own keys",
+   "n": 5,
+   "portal": "front door",
+   "title": "Own Keys"
+  },
+  {
+   "line": "With Om Property dealer",
+   "n": 6,
+   "portal": null,
+   "title": "Housewarming"
+  }
+ ],
+ "slug": "om-property-dealer",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "style": "documentary_natural",
+ "nameboard": "composited"
+}
