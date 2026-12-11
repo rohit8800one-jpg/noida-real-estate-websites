@@ -1,0 +1,78 @@
+{
+ "slug": "surendra-b",
+ "client_display_name": "Surendra B",
+ "story": "S10",
+ "story_name": "The Growing Family",
+ "cast": "west",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 93125 56262",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Anil Kumar sharma"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Little One",
+   "line2": "Is Coming."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Room to",
+   "line2": "Grow."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Painting the Nursery",
+   "line": "A tiny room, big dreams",
+   "portal": "ultrasound photo frame"
+  },
+  {
+   "n": 2,
+   "title": "The Crib Corner",
+   "line": "Squeezed into a small room",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "The Sample Flat",
+   "line": "A hand on the belly",
+   "portal": "sample-flat door"
+  },
+  {
+   "n": 4,
+   "title": "Booking Day",
+   "line": "Balloons and sweets",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 5,
+   "title": "The First Night",
+   "line": "The baby's own nursery",
+   "portal": "nursery doorway"
+  },
+  {
+   "n": 6,
+   "title": "First Steps",
+   "line": "With Anil Kumar sharma",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 502,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S10-west-soft_morning_pastel-g1"
+}
