@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#C9A35C",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Area Squares"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Yours.",
+   "line2": "Finally."
+  }
+ ],
+ "client_display_name": "Area Squares",
+ "headline_variant": "H1",
+ "hero_weight_kb": 442,
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 88105 80800",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Studying under a single bulb",
+   "n": 1,
+   "portal": "room window with distant city lights",
+   "title": "One Small Bulb"
+  },
+  {
+   "line": "A message that changed everything",
+   "n": 2,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "First Result"
+  },
+  {
+   "line": "Saving, rupee by rupee",
+   "n": 3,
+   "portal": "laptop screen showing a savings milestone",
+   "title": "Night Shifts"
+  },
+  {
+   "line": "Parents beside him, proud",
+   "n": 4,
+   "portal": "project's main gate arch",
+   "title": "The Site"
+  },
+  {
+   "line": "Blessings and paperwork",
+   "n": 5,
+   "portal": "key in an open palm",
+   "title": "Signing Day"
+  },
+  {
+   "line": "With Area Squares",
+   "n": 6,
+   "portal": null,
+   "title": "Yours. Finally."
+  }
+ ],
+ "slug": "area-squares",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "style": "golden_hour_cinematic",
+ "nameboard": "composited"
+}
