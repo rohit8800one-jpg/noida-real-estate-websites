@@ -1,0 +1,92 @@
+{
+ "slug": "balaji-real-estate-services",
+ "client_display_name": "Balaji real estate services",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 98103 09674",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "cast": "west",
+ "style": "fresh_monsoon",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#4E7D7A"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S09-west-fresh_monsoon-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Balaji real estate services",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing.",
+   "sub": "Look Where the City Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity.",
+   "sub": "Decide With Clarity."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Comparing Options",
+   "line": "Calculator and papers"
+  },
+  {
+   "n": 2,
+   "title": "The Growth Map",
+   "line": "Where the city is going"
+  },
+  {
+   "n": 3,
+   "title": "The Site Visit",
+   "line": "New roads, new infrastructure"
+  },
+  {
+   "n": 4,
+   "title": "Clear Title",
+   "line": "Paperwork, checked twice"
+  },
+  {
+   "n": 5,
+   "title": "Years Later",
+   "line": "Roads and homes around it"
+  },
+  {
+   "n": 6,
+   "title": "Decide With Clarity",
+   "line": "With Balaji real estate services"
+  }
+ ],
+ "hero_weight_kb": 571,
+ "scene_sizes_kb": {
+  "s1": 92,
+  "s2": 89,
+  "s3": 86,
+  "s4": 87,
+  "s5": 99,
+  "s6": 115
+ },
+ "images_generated": 6,
+ "images_used": 3,
+ "images_wasted": 3,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "character-sheet v1 WASTED: generated with the wrong family text (S08 family used by mistake); regenerated with the correct S09 group sheet text",
+  "s1-v1 kept: laptop right-of-centre, man's chin + son's face graze paste zone; 1 regen used (v2: laptop larger but wife's face inside paste zone) so v1 restored; comp1 paste sits inside the laptop screen, reads clean",
+  "s2-v2 kept: tablet large on post centre-right, man's chin grazes paste left edge; v1 worse (tablet tiny bottom-left, wife's face in zone); comp2 paste sits inside the tablet, reads clean",
+  "pre-existing shared-group defects: s3 advisor's pointing hand inside central 50% (paste hides hand in comp3); s5 fingertips cross into paste zone"
+ ]
+}
