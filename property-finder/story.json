@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#4E7D7A",
+  "primary": "#101A35"
+ },
+ "cast": "west",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Property finder"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules."
+  }
+ ],
+ "client_display_name": "Property finder",
+ "headline_variant": "H3",
+ "hero_weight_kb": 586,
+ "images_generated": 5,
+ "images_used": 2,
+ "images_wasted": 3,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "phone": "+91 85869 22396",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "The salary message",
+   "n": 1,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "First Salary"
+  },
+  {
+   "line": "Roommates and chaos",
+   "n": 2,
+   "portal": "window",
+   "title": "The Shared Room"
+  },
+  {
+   "line": "Where the furniture goes",
+   "n": 3,
+   "portal": "mirror in the show flat",
+   "title": "Imagining Home"
+  },
+  {
+   "line": "Proud parents, far away",
+   "n": 4,
+   "portal": "laptop screen",
+   "title": "Parents on the Call"
+  },
+  {
+   "line": "Own door, own keys",
+   "n": 5,
+   "portal": "front door",
+   "title": "Own Keys"
+  },
+  {
+   "line": "With Property finder",
+   "n": 6,
+   "portal": null,
+   "title": "Housewarming"
+  }
+ ],
+ "slug": "property-finder",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "style": "fresh_monsoon"
+}
