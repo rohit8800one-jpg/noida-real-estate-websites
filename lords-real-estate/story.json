@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "west",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Home Is Where",
+   "line2": "Lords Real Estate Takes You"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Yours.",
+   "line2": "Finally."
+  }
+ ],
+ "client_display_name": "Lords Real Estate",
+ "headline_variant": "H4",
+ "hero_weight_kb": 587,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 98102 11211",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Studying under a single bulb",
+   "n": 1,
+   "portal": "room window with distant city lights",
+   "title": "One Small Bulb"
+  },
+  {
+   "line": "A message that changed everything",
+   "n": 2,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "First Result"
+  },
+  {
+   "line": "Saving, rupee by rupee",
+   "n": 3,
+   "portal": "laptop screen showing a savings milestone",
+   "title": "Night Shifts"
+  },
+  {
+   "line": "Parents beside him, proud",
+   "n": 4,
+   "portal": "project's main gate arch",
+   "title": "The Site"
+  },
+  {
+   "line": "Blessings and paperwork",
+   "n": 5,
+   "portal": "key in an open palm",
+   "title": "Signing Day"
+  },
+  {
+   "line": "With Lords Real Estate",
+   "n": 6,
+   "portal": null,
+   "title": "Yours. Finally."
+  }
+ ],
+ "slug": "lords-real-estate",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "style": "festive_lights",
+ "nameboard": "composited"
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "m-s-realtors",
+ "client_display_name": "M S Realtors",
+ "story": "S04",
+ "story_name": "A Gift for Parents",
+ "cast": "west",
+ "style": "fresh_monsoon",
+ "headline_variant": "H2",
+ "locked": true,
+ "phone": "+91 80627 57205",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Anant Rent Apartments and PG Service"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Promise",
+   "line2": "Kept."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "For Those Who Gave",
+   "line2": "Us Everything."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Call Home",
+   "line": "A video call from the city",
+   "portal": "laptop screen (video call)"
+  },
+  {
+   "n": 2,
+   "title": "The Old House",
+   "line": "Mother at the window",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Choosing for Them",
+   "line": "A home for parents",
+   "portal": "project model gate"
+  },
+  {
+   "n": 4,
+   "title": "The Surprise Drive",
+   "line": "Parents arrive at the gate",
+   "portal": "car windshield"
+  },
+  {
+   "n": 5,
+   "title": "Stepping In",
+   "line": "Father touches the wall",
+   "portal": "puja/prayer-corner door"
+  },
+  {
+   "n": 6,
+   "title": "Dinner Together",
+   "line": "With Anant Rent Apartments and PG Service",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 693,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S04-west-fresh_monsoon-g1"
+}
