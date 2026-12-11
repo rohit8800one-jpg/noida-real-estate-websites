@@ -1,0 +1,78 @@
+{
+ "slug": "h3v-properties",
+ "client_display_name": "H3V Properties",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "cast": "west",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 99114 38929",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Alwar real estate"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Desk",
+   "line": "Comparing savings options",
+   "portal": "laptop chart"
+  },
+  {
+   "n": 2,
+   "title": "The Growth Map",
+   "line": "Where the city is heading",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 3,
+   "title": "The Site Visit",
+   "line": "New roads, new infrastructure",
+   "portal": "car windshield"
+  },
+  {
+   "n": 4,
+   "title": "Clear Titles",
+   "line": "Paperwork, checked twice",
+   "portal": "document folder window"
+  },
+  {
+   "n": 5,
+   "title": "Years Later",
+   "line": "Roads and homes around it",
+   "portal": "binoculars"
+  },
+  {
+   "n": 6,
+   "title": "Decide With Clarity",
+   "line": "With Alwar real estate",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 474,
+ "images_generated": 5,
+ "images_used": 4,
+ "images_wasted": 1,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S09-west-soft_morning_pastel-g2"
+}
