@@ -1,0 +1,78 @@
+{
+ "slug": "aashish-properties",
+ "client_display_name": "Aashish Properties",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "cast": "west",
+ "style": "documentary_natural",
+ "headline_variant": "H4",
+ "locked": true,
+ "phone": "+91 98737 17645",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Home Is Where",
+   "line2": "Alwar Properties and Developers Takes You"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Room for",
+   "line2": "Everyone."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Drawing",
+   "line": "A grandchild's big house",
+   "portal": "the drawing"
+  },
+  {
+   "n": 2,
+   "title": "The Plan Table",
+   "line": "Sheets spread, everyone talking",
+   "portal": "plan sheet"
+  },
+  {
+   "n": 3,
+   "title": "Into the Garden",
+   "line": "Running through the gate",
+   "portal": "garden gate"
+  },
+  {
+   "n": 4,
+   "title": "Moving Day",
+   "line": "Grandfather carries the heirloom",
+   "portal": "prayer/heirloom-corner door"
+  },
+  {
+   "n": 5,
+   "title": "Dinner Together",
+   "line": "Three generations, one table",
+   "portal": "dining-room window"
+  },
+  {
+   "n": 6,
+   "title": "Terrace at Dusk",
+   "line": "With Alwar Properties and Developers",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 759,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S07-west-documentary_natural-g1"
+}
