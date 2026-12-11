@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#7E8C6F",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. PVS Realtors Property"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Promise",
+   "line2": "Kept."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "For Those Who",
+   "line2": "Gave Us Everything."
+  }
+ ],
+ "client_display_name": "PVS Realtors Property",
+ "headline_variant": "H3",
+ "hero_weight_kb": 501,
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 95574 79210",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Miles apart, close at heart",
+   "n": 1,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "The Video Call"
+  },
+  {
+   "line": "Mother at the window",
+   "n": 2,
+   "portal": "old house window",
+   "title": "The Old House"
+  },
+  {
+   "line": "A home for his parents",
+   "n": 3,
+   "portal": "project model gate",
+   "title": "Choosing for Them"
+  },
+  {
+   "line": "Parents arrive",
+   "n": 4,
+   "portal": "car windshield",
+   "title": "The Surprise Drive"
+  },
+  {
+   "line": "Father touches the wall",
+   "n": 5,
+   "portal": "puja/prayer-corner door",
+   "title": "Stepping In"
+  },
+  {
+   "line": "With PVS Realtors Property",
+   "n": 6,
+   "portal": null,
+   "title": "Dinner Together"
+  }
+ ],
+ "slug": "pvs-realtors-property",
+ "story": "S04",
+ "story_name": "A Gift for Parents",
+ "style": "documentary_natural",
+ "nameboard": "composited"
+}
