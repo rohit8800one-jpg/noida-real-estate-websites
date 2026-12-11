@@ -1,0 +1,92 @@
+{
+ "slug": "snj-realty-international-private-limited",
+ "client_display_name": "SNJ Realty International Private Limited",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 99999 51117",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D98E32"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S09-west-festive_lights-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with SNJ Realty International Private Limited",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing.",
+   "sub": "Look Where the City Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity.",
+   "sub": "Decide With Clarity."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Comparing Options",
+   "line": "Calculator and papers"
+  },
+  {
+   "n": 2,
+   "title": "The Growth Map",
+   "line": "Where the city is going"
+  },
+  {
+   "n": 3,
+   "title": "The Site Visit",
+   "line": "New roads, new infrastructure"
+  },
+  {
+   "n": 4,
+   "title": "Clear Title",
+   "line": "Paperwork, checked twice"
+  },
+  {
+   "n": 5,
+   "title": "Years Later",
+   "line": "Roads and homes around it"
+  },
+  {
+   "n": 6,
+   "title": "Decide With Clarity",
+   "line": "With SNJ Realty International Private Limited"
+  }
+ ],
+ "hero_weight_kb": 520,
+ "scene_sizes_kb": {
+  "s1": 68,
+  "s2": 76,
+  "s3": 93,
+  "s4": 86,
+  "s5": 98,
+  "s6": 97
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "character-sheet came back landscape (1920x1280); centre-crop splits the son's strip with the man's face at the top-right - reference only, acceptable",
+  "s1-v2 kept: laptop huge centre-left, man's face grazes paste zone; v1 also had 1 face in zone (man); comp1 paste sits inside the laptop screen, reads clean",
+  "s2-v2 kept: tablet huge centre-right, man's face grazes paste zone; v1 worse (tablet bottom-left, wife + son faces in zone); comp2 paste sits inside the tablet, reads clean",
+  "pre-existing shared-group defects: s3 advisor's (wife's) pointing hand inside central 50% (fingertip x~650); paste hides the hand in comp3, arm reads as pointing at the nested window. No regen spent; s5 single-lens close-up instead of a pair of binoculars (composition deviation); the lens is a clean portal, paste square fits inside the lens circle, all faces/hands clear - accepted"
+ ]
+}

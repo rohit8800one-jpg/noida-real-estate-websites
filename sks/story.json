@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with SKS"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Land That Grows",
+   "line2": "With You."
+  }
+ ],
+ "client_display_name": "SKS",
+ "headline_variant": "H2",
+ "hero_weight_kb": 698,
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 84484 30132",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Bored kids in the back seat",
+   "n": 1,
+   "portal": "car windshield",
+   "title": "Stuck in Traffic"
+  },
+  {
+   "line": "Green fields ahead",
+   "n": 2,
+   "portal": "side-view mirror",
+   "title": "The Highway Opens"
+  },
+  {
+   "line": "Soil in their hands",
+   "n": 3,
+   "portal": "wooden plot gate",
+   "title": "Our Plot"
+  },
+  {
+   "line": "Planted together",
+   "n": 4,
+   "portal": "plot marker board",
+   "title": "First Sapling"
+  },
+  {
+   "line": "Bonfire and cots",
+   "n": 5,
+   "portal": "telescope eyepiece",
+   "title": "Under the Stars"
+  },
+  {
+   "line": "With SKS",
+   "n": 6,
+   "portal": "nameboard",
+   "title": "Land That Grows"
+  }
+ ],
+ "slug": "sks",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "style": "soft_morning_pastel",
+ "nameboard": "composited"
+}
