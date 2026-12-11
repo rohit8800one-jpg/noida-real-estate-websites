@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Propmount Realty"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Room for",
+   "line2": "Everyone."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof."
+  }
+ ],
+ "client_display_name": "Propmount Realty",
+ "headline_variant": "H1",
+ "hero_weight_kb": 748,
+ "images_generated": 5,
+ "images_used": 2,
+ "images_wasted": 3,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "phone": "+91 82870 83800",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A big house, drawn small",
+   "n": 1,
+   "portal": "the drawing",
+   "title": "The Drawing"
+  },
+  {
+   "line": "Everyone around the table",
+   "n": 2,
+   "portal": "plan sheet",
+   "title": "Plan Sheets"
+  },
+  {
+   "line": "Running through the gate",
+   "n": 3,
+   "portal": "garden gate",
+   "title": "Into the Garden"
+  },
+  {
+   "line": "Grandfather carries the heirloom",
+   "n": 4,
+   "portal": "prayer/heirloom-corner door",
+   "title": "Moving Day"
+  },
+  {
+   "line": "Three generations",
+   "n": 5,
+   "portal": "dining-room window",
+   "title": "Dinner Table"
+  },
+  {
+   "line": "With Propmount Realty",
+   "n": 6,
+   "portal": null,
+   "title": "Kites at Dusk"
+  }
+ ],
+ "slug": "propmount-realty",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "style": "festive_lights"
+}
