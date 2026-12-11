@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Direct",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing.",
+   "sub": "Look Where the City Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity.",
+   "sub": "Decide With Clarity."
+  }
+ ],
+ "client_display_name": "Direct",
+ "headline_variant": "H1",
+ "hero_weight_kb": 578,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 92050 21366",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Desk",
+   "line": "Comparing the options",
+   "portal": "laptop chart"
+  },
+  {
+   "n": 2,
+   "title": "The Growth Map",
+   "line": "Where the city is growing",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 3,
+   "title": "The Site Visit",
+   "line": "Roads and plans ahead",
+   "portal": "car windshield"
+  },
+  {
+   "n": 4,
+   "title": "Clear Title",
+   "line": "Paperwork, checked twice",
+   "portal": "document folder window"
+  },
+  {
+   "n": 5,
+   "title": "Years Later",
+   "line": "A neighbourhood grown",
+   "portal": "binoculars"
+  },
+  {
+   "n": 6,
+   "title": "Decide With Clarity",
+   "line": "With Direct",
+   "portal": null
+  }
+ ],
+ "slug": "direct",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "style": "soft_morning_pastel",
+ "group_id": "S09-north-soft_morning_pastel-g1",
+ "nameboard": "composited"
+}
