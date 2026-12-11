@@ -1,0 +1,91 @@
+{
+ "slug": "verma-nirala-properties",
+ "client_display_name": "Verma Nirala Properties",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 93123 02614",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "cast": "west",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S07-west-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Verma Nirala Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Room for",
+   "line2": "Everyone.",
+   "sub": "Room for Everyone."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof.",
+   "sub": "Three Generations. One Roof."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Drawing",
+   "line": "A big house, drawn small"
+  },
+  {
+   "n": 2,
+   "title": "Plan Sheets",
+   "line": "Everyone around the table"
+  },
+  {
+   "n": 3,
+   "title": "Into the Garden",
+   "line": "Running through the gate"
+  },
+  {
+   "n": 4,
+   "title": "Moving Day",
+   "line": "Grandfather carries the heirloom"
+  },
+  {
+   "n": 5,
+   "title": "Dinner Table",
+   "line": "Three generations"
+  },
+  {
+   "n": 6,
+   "title": "Kites at Dusk",
+   "line": "With Verma Nirala Properties"
+  }
+ ],
+ "hero_weight_kb": 675,
+ "scene_sizes_kb": {
+  "s1": 123,
+  "s2": 129,
+  "s3": 125,
+  "s4": 101,
+  "s5": 94,
+  "s6": 100
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "nameboard refused: ",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v2 kept: drawing large centre-left, daughter's face grazes paste zone; v1 worse (drawing right, grandparents' faces in zone); comp1 paste sits inside the drawing, reads clean",
+  "s2-v2 kept: plan sheet large centre-right on easel, grandparents' faces graze paste left edge; v1 worse (sheet bottom-left, 3 faces in zone); comp2 paste sits inside the plan sheet, reads clean",
+  "pre-existing shared-group defects: comp5 tops of grandmother's, father's and mother's heads (backs) graze the paste bottom edge; comp3 grandmother's right hand and mother's left hand graze paste zone (minor)"
+ ]
+}
