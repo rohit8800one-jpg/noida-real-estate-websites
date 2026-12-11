@@ -1,0 +1,91 @@
+{
+ "slug": "rakesh",
+ "client_display_name": "Rakesh",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 92100 26036",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D98E32"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S02-west-festive_lights-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Rakesh",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small.",
+   "sub": "Every Dream Starts Small."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Yours.",
+   "line2": "Finally.",
+   "sub": "Yours. Finally."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "One Small Bulb",
+   "line": "Studying under a single bulb"
+  },
+  {
+   "n": 2,
+   "title": "First Result",
+   "line": "A message that changed everything"
+  },
+  {
+   "n": 3,
+   "title": "Night Shifts",
+   "line": "Saving, rupee by rupee"
+  },
+  {
+   "n": 4,
+   "title": "The Site",
+   "line": "Parents beside him, proud"
+  },
+  {
+   "n": 5,
+   "title": "Signing Day",
+   "line": "Blessings and paperwork"
+  },
+  {
+   "n": 6,
+   "title": "Yours. Finally.",
+   "line": "With Rakesh"
+  }
+ ],
+ "hero_weight_kb": 506,
+ "scene_sizes_kb": {
+  "s1": 68,
+  "s2": 68,
+  "s3": 79,
+  "s4": 115,
+  "s5": 99,
+  "s6": 74
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v2 kept: window huge centre-left, NO face in paste zone; v1 worse (window centre-right, boy's face in zone); comp1 paste sits inside the window, reads clean",
+  "s2-v1 kept: laptop large bottom-left, teen's face grazes paste zone; v2 worse (laptop huge centre-right, parents' faces in zone); comp2 paste sits inside the laptop screen, reads clean",
+  "pre-existing shared-group defects: s3-v1 wasted (portal off-centre) - fixed by 1 regen; s5 base no literal palm+key portal; glow-ring portal accepted; comp5 papers faint illegible scribble text"
+ ]
+}

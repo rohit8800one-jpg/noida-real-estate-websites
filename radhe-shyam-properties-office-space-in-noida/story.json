@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Radhe shyam properties (Office Space in Noida"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules."
+  }
+ ],
+ "client_display_name": "Radhe shyam properties (Office Space in Noida",
+ "headline_variant": "H1",
+ "hero_weight_kb": 525,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 98110 87167",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "The salary message",
+   "n": 1,
+   "portal": "laptop screen",
+   "title": "First Salary"
+  },
+  {
+   "line": "Roommates and chaos",
+   "n": 2,
+   "portal": "window",
+   "title": "The Shared Room"
+  },
+  {
+   "line": "Where the furniture goes",
+   "n": 3,
+   "portal": "mirror in the show flat",
+   "title": "Imagining Home"
+  },
+  {
+   "line": "Proud parents, far away",
+   "n": 4,
+   "portal": "laptop screen",
+   "title": "Parents on the Call"
+  },
+  {
+   "line": "Own door, own keys",
+   "n": 5,
+   "portal": "front door",
+   "title": "Own Keys"
+  },
+  {
+   "line": "With Radhe shyam properties (Office Space in Noida",
+   "n": 6,
+   "portal": null,
+   "title": "Housewarming"
+  }
+ ],
+ "slug": "radhe-shyam-properties-office-space-in-noida",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "style": "festive_lights",
+ "nameboard": "nameboard refused: "
+}
