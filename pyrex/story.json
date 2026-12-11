@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with PYREX",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "She Made",
+   "line2": "a Promise.",
+   "sub": "She Made a Promise."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "A Home in Her",
+   "line2": "Mother's Name.",
+   "sub": "A Home in Her Mother's Name."
+  }
+ ],
+ "client_display_name": "PYREX",
+ "headline_variant": "H1",
+ "hero_weight_kb": 530,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 98211 17065",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Late Nights",
+   "line": "Working for her promise",
+   "portal": "photo frame"
+  },
+  {
+   "n": 2,
+   "title": "The Sewing Machine",
+   "line": "Mother's night shift",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Signing Alone",
+   "line": "Her name on the papers",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 4,
+   "title": "The Key Box",
+   "line": "A gift for mother",
+   "portal": "key-box lid opening"
+  },
+  {
+   "n": 5,
+   "title": "Mother Enters",
+   "line": "Hand in hand",
+   "portal": "front door"
+  },
+  {
+   "n": 6,
+   "title": "Her Mother's Kitchen",
+   "line": "With PYREX",
+   "portal": null
+  }
+ ],
+ "slug": "pyrex",
+ "story": "S05",
+ "story_name": "The Daughter's Promise",
+ "style": "golden_hour_cinematic",
+ "group_id": "S05-north-golden_hour_cinematic-g1",
+ "nameboard": "composited"
+}
