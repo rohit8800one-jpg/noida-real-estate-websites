@@ -1,0 +1,91 @@
+{
+ "slug": "any-property",
+ "client_display_name": "ANY PROPERTY",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 74049 72453",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "cast": "west",
+ "style": "fresh_monsoon",
+ "headline_variant": "H2",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#4E7D7A"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S03-west-fresh_monsoon-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with ANY PROPERTY",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit.",
+   "sub": "Plan. Choose. Commit."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Our First",
+   "line2": "Home.",
+   "sub": "Our First Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Sketching Dreams",
+   "line": "A layout on a notepad"
+  },
+  {
+   "n": 2,
+   "title": "The Loan Desk",
+   "line": "Holding hands, planning ahead"
+  },
+  {
+   "n": 3,
+   "title": "Choosing Our Unit",
+   "line": "One window, highlighted"
+  },
+  {
+   "n": 4,
+   "title": "The Ribbon Key",
+   "line": "A key tied with a ribbon"
+  },
+  {
+   "n": 5,
+   "title": "Across the Threshold",
+   "line": "Sweets and a lamp"
+  },
+  {
+   "n": 6,
+   "title": "Our First Home",
+   "line": "With ANY PROPERTY"
+  }
+ ],
+ "hero_weight_kb": 430,
+ "scene_sizes_kb": {
+  "s1": 78,
+  "s2": 74,
+  "s3": 67,
+  "s4": 76,
+  "s5": 76,
+  "s6": 58
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "nameboard refused: ",
+ "nameboard_status": "named-truncated",
+ "defects": [
+  "s1-v2 kept: notepad large centre-left, wife's face grazes paste zone; v1 worse (notepad bottom-right, husband's face in zone); comp1 paste sits inside the notepad, reads clean",
+  "s2-v2 kept: tablet huge centre-right, husband's face grazes paste left edge; v1 worse (tablet bottom-left, wife's face in zone); comp2 paste sits inside the tablet, reads clean",
+  "pre-existing shared-group defects: s4 the couple holds two keys (one each) rather than one shared key; reads fine as a handover; T03 prompt fix applied to s3/s4/s5 (outer 15% bands, central 70% empty); s3 uses 'looking together' so no hands enter the centre"
+ ]
+}

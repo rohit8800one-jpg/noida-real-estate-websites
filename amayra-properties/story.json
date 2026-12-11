@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#7E8C6F",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Amayra Properties"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Visit. Decide.",
+   "line2": "Book."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Welcome",
+   "line2": "Home."
+  }
+ ],
+ "client_display_name": "Amayra Properties",
+ "headline_variant": "H1",
+ "hero_weight_kb": 504,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 92660 93151",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Breakfast in a rented flat",
+   "n": 1,
+   "portal": "brochure cover",
+   "title": "Cramped Mornings"
+  },
+  {
+   "line": "A model of the dream",
+   "n": 2,
+   "portal": "model's miniature main gate",
+   "title": "The Site Visit"
+  },
+  {
+   "line": "Signing the papers",
+   "n": 3,
+   "portal": "laptop screen",
+   "title": "Booking Day"
+  },
+  {
+   "line": "An open door, finally",
+   "n": 4,
+   "portal": "open front door",
+   "title": "The Keys"
+  },
+  {
+   "line": "Sweets, a lamp, a new home",
+   "n": 5,
+   "portal": "living-room window with evening light",
+   "title": "First Entry"
+  },
+  {
+   "line": "With Amayra Properties",
+   "n": 6,
+   "portal": null,
+   "title": "Welcome Home"
+  }
+ ],
+ "slug": "amayra-properties",
+ "story": "S01",
+ "story_name": "The Happy Family",
+ "style": "documentary_natural",
+ "nameboard": "composited"
+}
