@@ -1,0 +1,78 @@
+{
+ "slug": "sharma-associates-sector-71-noida",
+ "client_display_name": "Sharma Associates Sector 71 Noida",
+ "story": "S05",
+ "story_name": "The Daughter's Promise",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H4",
+ "locked": true,
+ "phone": "+91 98991 57001",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Home Is Where",
+   "line2": "Baba property Takes You"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "She Made",
+   "line2": "a Promise."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "A Home in Her",
+   "line2": "Mother's Name."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Working Late",
+   "line": "Her mother's photo nearby",
+   "portal": "photo frame"
+  },
+  {
+   "n": 2,
+   "title": "The Sewing Machine",
+   "line": "Nights that built a dream",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Signing Alone",
+   "line": "Booking papers, her name",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 4,
+   "title": "The Key Box",
+   "line": "A small box for mother",
+   "portal": "key-box lid opening"
+  },
+  {
+   "n": 5,
+   "title": "Mother Enters",
+   "line": "Hand in hand, through the door",
+   "portal": "front door"
+  },
+  {
+   "n": 6,
+   "title": "Her Own Corner",
+   "line": "With Baba property",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 655,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S05-west-festive_lights-g1"
+}
