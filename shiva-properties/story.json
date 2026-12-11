@@ -1,0 +1,78 @@
+{
+ "slug": "shiva-properties",
+ "client_display_name": "Shiva Properties",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "cast": "west",
+ "style": "documentary_natural",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 90153 45601",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Shiva Properties"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Salary Message",
+   "line": "First pay, first dream",
+   "portal": "laptop screen (salary message)"
+  },
+  {
+   "n": 2,
+   "title": "The Shared Room",
+   "line": "Roommates and cheerful chaos",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Imagining Furniture",
+   "line": "The mirror in the show flat",
+   "portal": "mirror in the show flat"
+  },
+  {
+   "n": 4,
+   "title": "The Video Call",
+   "line": "Proud parents on screen",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 5,
+   "title": "Own-Door Selfie",
+   "line": "Keys in hand",
+   "portal": "front door"
+  },
+  {
+   "n": 6,
+   "title": "Housewarming",
+   "line": "With Shiva Properties",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 537,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S11-west-documentary_natural-g1"
+}

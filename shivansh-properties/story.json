@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Shivansh properties"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Our First",
+   "line2": "Home."
+  }
+ ],
+ "client_display_name": "Shivansh properties",
+ "headline_variant": "H1",
+ "hero_weight_kb": 325,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 78384 07585",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A layout on a notepad",
+   "n": 1,
+   "portal": "notepad sketch",
+   "title": "Sketching Dreams"
+  },
+  {
+   "line": "Holding hands, planning ahead",
+   "n": 2,
+   "portal": "tablet screen",
+   "title": "The Loan Desk"
+  },
+  {
+   "line": "One window, highlighted",
+   "n": 3,
+   "portal": "highlighted unit window on the board",
+   "title": "Choosing Our Unit"
+  },
+  {
+   "line": "A key tied with a ribbon",
+   "n": 4,
+   "portal": "front door",
+   "title": "The Ribbon Key"
+  },
+  {
+   "line": "Sweets and a lamp",
+   "n": 5,
+   "portal": "bedroom window",
+   "title": "Across the Threshold"
+  },
+  {
+   "line": "With Shivansh properties",
+   "n": 6,
+   "portal": null,
+   "title": "Our First Home"
+  }
+ ],
+ "slug": "shivansh-properties",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "style": "soft_morning_pastel",
+ "nameboard": "composited"
+}
