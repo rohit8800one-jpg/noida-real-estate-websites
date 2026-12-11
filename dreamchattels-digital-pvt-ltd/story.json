@@ -1,0 +1,91 @@
+{
+ "slug": "dreamchattels-digital-pvt-ltd",
+ "client_display_name": "DreamChattels Digital Pvt Ltd",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 99790 92377",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "cast": "west",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S02-west-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with DreamChattels Digital Pvt Ltd",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small.",
+   "sub": "Every Dream Starts Small."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Yours.",
+   "line2": "Finally.",
+   "sub": "Yours. Finally."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "One Small Bulb",
+   "line": "Studying under a single bulb"
+  },
+  {
+   "n": 2,
+   "title": "First Result",
+   "line": "A message that changed everything"
+  },
+  {
+   "n": 3,
+   "title": "Night Shifts",
+   "line": "Saving, rupee by rupee"
+  },
+  {
+   "n": 4,
+   "title": "The Site",
+   "line": "Parents beside him, proud"
+  },
+  {
+   "n": 5,
+   "title": "Signing Day",
+   "line": "Blessings and paperwork"
+  },
+  {
+   "n": 6,
+   "title": "Yours. Finally.",
+   "line": "With DreamChattels Digital Pvt Ltd"
+  }
+ ],
+ "hero_weight_kb": 410,
+ "scene_sizes_kb": {
+  "s1": 53,
+  "s2": 56,
+  "s3": 68,
+  "s4": 84,
+  "s5": 72,
+  "s6": 75
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v2 kept: window large centre-left, no face in paste zone; v1 worse (window right, boy's face in zone); comp1 paste sits inside the window, reads clean",
+  "s2-v2 kept: laptop large centre-right, adult + boy faces graze paste left edge; v1 worse (laptop bottom-left, teenager's face in zone); comp2 paste sits inside the laptop screen, reads clean",
+  "pre-existing shared-group defects: comp4 gate wider than paste; comp5 papers faint illegible scribble text"
+ ]
+}

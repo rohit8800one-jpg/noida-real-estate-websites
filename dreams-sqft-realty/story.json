@@ -1,0 +1,78 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "west",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Dreams Sqft Realty"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Our First",
+   "line2": "Home."
+  }
+ ],
+ "client_display_name": "Dreams Sqft Realty",
+ "group_id": "S03-west-festive_lights-g1",
+ "headline_variant": "H1",
+ "hero_weight_kb": 531,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "phone": "+91 90133 22362",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A layout on a notepad",
+   "n": 1,
+   "portal": "notepad sketch",
+   "title": "Sketching Dreams"
+  },
+  {
+   "line": "Holding hands, planning ahead",
+   "n": 2,
+   "portal": "tablet screen",
+   "title": "The Loan Desk"
+  },
+  {
+   "line": "One window, highlighted",
+   "n": 3,
+   "portal": "highlighted unit window on the board",
+   "title": "Choosing Our Unit"
+  },
+  {
+   "line": "A key tied with a ribbon",
+   "n": 4,
+   "portal": "front door",
+   "title": "The Ribbon Key"
+  },
+  {
+   "line": "Sweets and a lamp",
+   "n": 5,
+   "portal": "bedroom window",
+   "title": "Across the Threshold"
+  },
+  {
+   "line": "With Dreams Sqft Realty",
+   "n": 6,
+   "portal": null,
+   "title": "Our First Home"
+  }
+ ],
+ "slug": "dreams-sqft-realty",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "style": "festive_lights"
+}
