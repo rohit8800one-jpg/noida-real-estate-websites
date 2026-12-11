@@ -1,0 +1,92 @@
+{
+ "slug": "kunwar-properties",
+ "client_display_name": "KUNWAR PROPERTIES",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 84479 59772",
+ "story": "S05",
+ "story_name": "The Daughter's Promise",
+ "cast": "west",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S05-west-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with KUNWAR PROPERTIES",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "She Made",
+   "line2": "a Promise.",
+   "sub": "She Made a Promise."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "A Home in Her",
+   "line2": "Mother's Name.",
+   "sub": "A Home in Her Mother's Name."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Late Nights",
+   "line": "Her mother's photo by the monitor"
+  },
+  {
+   "n": 2,
+   "title": "The Sewing Machine",
+   "line": "A flashback in lamplight"
+  },
+  {
+   "n": 3,
+   "title": "Signing Alone",
+   "line": "Her name on the papers"
+  },
+  {
+   "n": 4,
+   "title": "The Key Box",
+   "line": "A small box, a big promise"
+  },
+  {
+   "n": 5,
+   "title": "Mother Walks In",
+   "line": "Hand in hand"
+  },
+  {
+   "n": 6,
+   "title": "Her Mother's Kitchen",
+   "line": "With KUNWAR PROPERTIES"
+  }
+ ],
+ "hero_weight_kb": 498,
+ "scene_sizes_kb": {
+  "s1": 71,
+  "s2": 69,
+  "s3": 66,
+  "s4": 100,
+  "s5": 102,
+  "s6": 87
+ },
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "nameboard refused: ",
+ "nameboard_status": "named-truncated",
+ "defects": [
+  "s1-v2 kept: frame huge centre-left, no face in paste zone; v1 worse (frame huge centre-right, daughter's face in zone); comp1 paste sits inside the frame, reads clean",
+  "s2-v1 kept: window large centre-left, mother's face grazes paste top edge only; comp2 paste sits inside the window, reads clean",
+  "pre-existing shared-group defects: s5 minor mother's nose touches the paste left edge; daughter's peach dress hangs below paste bottom edge; clasped hands below paste bottom; s3 minor paste centred in laptop screen, left portion of screen blank dark; reads as screen content",
+  "comp6: nameboard 'Sai' sits at top-centre, daughter's head just below it - legible"
+ ]
+}
