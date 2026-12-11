@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#4E7D7A",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Step Into Your Future",
+   "line2": "with Shekhar Properties Consultant"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Room for",
+   "line2": "Everyone."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof."
+  }
+ ],
+ "client_display_name": "Shekhar Properties Consultant",
+ "headline_variant": "H5",
+ "hero_weight_kb": 775,
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 85279 63571",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A big house, drawn small",
+   "n": 1,
+   "portal": "the drawing",
+   "title": "The Drawing"
+  },
+  {
+   "line": "Everyone around the table",
+   "n": 2,
+   "portal": "plan sheet",
+   "title": "Plan Sheets"
+  },
+  {
+   "line": "Running through the gate",
+   "n": 3,
+   "portal": "garden gate",
+   "title": "Into the Garden"
+  },
+  {
+   "line": "Grandfather carries the heirloom",
+   "n": 4,
+   "portal": "prayer/heirloom-corner door",
+   "title": "Moving Day"
+  },
+  {
+   "line": "Three generations",
+   "n": 5,
+   "portal": "dining-room window",
+   "title": "Dinner Table"
+  },
+  {
+   "line": "With Shekhar Properties Consultant",
+   "n": 6,
+   "portal": null,
+   "title": "Kites at Dusk"
+  }
+ ],
+ "slug": "shekhar-properties-consultant",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "style": "fresh_monsoon",
+ "nameboard": "composited"
+}
