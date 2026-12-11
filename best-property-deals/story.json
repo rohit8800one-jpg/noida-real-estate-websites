@@ -1,0 +1,78 @@
+{
+ "slug": "best-property-deals",
+ "client_display_name": "Best Property Deals",
+ "story": "S01",
+ "story_name": "The Happy Family",
+ "cast": "west",
+ "style": "documentary_natural",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 99960 63999",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Best Property Deals"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Visit. Decide.",
+   "line2": "Book."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Welcome",
+   "line2": "Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Cramped Mornings",
+   "line": "Breakfast in a rented flat",
+   "portal": "brochure cover"
+  },
+  {
+   "n": 2,
+   "title": "The Site Visit",
+   "line": "A model of the dream",
+   "portal": "model's miniature main gate"
+  },
+  {
+   "n": 3,
+   "title": "Booking Day",
+   "line": "Signing the papers",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 4,
+   "title": "The Keys",
+   "line": "An open door, finally",
+   "portal": "open front door"
+  },
+  {
+   "n": 5,
+   "title": "First Entry",
+   "line": "Sweets, a lamp, a new home",
+   "portal": "living-room window with evening light"
+  },
+  {
+   "n": 6,
+   "title": "Welcome Home",
+   "line": "With Best Property Deals",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 626,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S01-west-documentary_natural-g1"
+}

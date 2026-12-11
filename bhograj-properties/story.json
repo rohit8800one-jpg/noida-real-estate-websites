@@ -1,0 +1,91 @@
+{
+ "slug": "bhograj-properties",
+ "client_display_name": "Bhograj Properties",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 95409 80763",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "cast": "west",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S03-west-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Bhograj Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit.",
+   "sub": "Plan. Choose. Commit."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Our First",
+   "line2": "Home.",
+   "sub": "Our First Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Sketching Dreams",
+   "line": "A layout on a notepad"
+  },
+  {
+   "n": 2,
+   "title": "The Loan Desk",
+   "line": "Holding hands, planning ahead"
+  },
+  {
+   "n": 3,
+   "title": "Choosing Our Unit",
+   "line": "One window, highlighted"
+  },
+  {
+   "n": 4,
+   "title": "The Ribbon Key",
+   "line": "A key tied with a ribbon"
+  },
+  {
+   "n": 5,
+   "title": "Across the Threshold",
+   "line": "Sweets and a lamp"
+  },
+  {
+   "n": 6,
+   "title": "Our First Home",
+   "line": "With Bhograj Properties"
+  }
+ ],
+ "hero_weight_kb": 378,
+ "scene_sizes_kb": {
+  "s1": 64,
+  "s2": 56,
+  "s3": 67,
+  "s4": 65,
+  "s5": 65,
+  "s6": 58
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v1 kept: notepad low bottom-right, paste floats as a framed picture above the table at 1->2 (visible rectangle); 1 regen used (v2: notepad larger but wife's face inside paste zone) so v1 restored",
+  "s2-v2 kept: tablet large centre-right, husband's chin grazes paste top-left corner; v1 worse (tablet low-left, wife's face in zone); comp2 paste sits inside the tablet screen, reads clean",
+  "character-sheet came back as 3 vertical strips (centre-cropped, reference only)"
+ ]
+}
