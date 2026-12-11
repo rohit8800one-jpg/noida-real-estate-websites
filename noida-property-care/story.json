@@ -1,0 +1,78 @@
+{
+ "slug": "noida-property-care",
+ "client_display_name": "Noida Property Care",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "cast": "west",
+ "style": "fresh_monsoon",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 99106 19063",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Jaipur realestate"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Coming",
+   "line2": "Home."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Rooted",
+   "line2": "Again."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Far From Home",
+   "line": "A property video at dusk",
+   "portal": "laptop screen (property video)"
+  },
+  {
+   "n": 2,
+   "title": "Descending Home",
+   "line": "Sunrise over the city",
+   "portal": "airplane window"
+  },
+  {
+   "n": 3,
+   "title": "Airport Hugs",
+   "line": "The car ride home",
+   "portal": "car windshield"
+  },
+  {
+   "n": 4,
+   "title": "Walking the Project",
+   "line": "With the representative",
+   "portal": "project gate"
+  },
+  {
+   "n": 5,
+   "title": "Handshake Day",
+   "line": "Paperwork, family approving",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 6,
+   "title": "Rooted Again",
+   "line": "With Jaipur realestate",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 694,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S06-west-fresh_monsoon-g1"
+}
