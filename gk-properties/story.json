@@ -1,0 +1,78 @@
+{
+ "slug": "gk-properties",
+ "client_display_name": "GK Properties",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "cast": "west",
+ "style": "documentary_natural",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 70654 24871",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with RGM Associates"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Land That Grows",
+   "line2": "With You."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Stuck in Traffic",
+   "line": "Bored kids, city noise",
+   "portal": "car windshield"
+  },
+  {
+   "n": 2,
+   "title": "The Open Highway",
+   "line": "Green fields ahead",
+   "portal": "side-view mirror"
+  },
+  {
+   "n": 3,
+   "title": "Our Own Plot",
+   "line": "Soil in hand, kids running",
+   "portal": "wooden plot gate"
+  },
+  {
+   "n": 4,
+   "title": "The First Sapling",
+   "line": "Planted by the marker",
+   "portal": "plot marker board"
+  },
+  {
+   "n": 5,
+   "title": "Under the Stars",
+   "line": "Bonfire, cots, stargazing",
+   "portal": "telescope eyepiece"
+  },
+  {
+   "n": 6,
+   "title": "Under Our Tree",
+   "line": "With RGM Associates",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 722,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S08-west-documentary_natural-g1"
+}
