@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Delhi NCR Agents",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind.",
+   "sub": "Leave the Noise Behind."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Land That Grows",
+   "line2": "With You.",
+   "sub": "Land That Grows With You."
+  }
+ ],
+ "client_display_name": "Mahagauri properties",
+ "headline_variant": "H1",
+ "hero_weight_kb": 816,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 98715 25927",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Stuck in Traffic",
+   "line": "The city that never stops",
+   "portal": "car windshield"
+  },
+  {
+   "n": 2,
+   "title": "The Open Highway",
+   "line": "Green fields ahead",
+   "portal": "side-view mirror"
+  },
+  {
+   "n": 3,
+   "title": "First Steps on the Plot",
+   "line": "Soil in hand",
+   "portal": "wooden plot gate"
+  },
+  {
+   "n": 4,
+   "title": "The Sapling",
+   "line": "Planted together",
+   "portal": "plot marker board"
+  },
+  {
+   "n": 5,
+   "title": "Under the Stars",
+   "line": "Bonfire evenings",
+   "portal": "telescope eyepiece"
+  },
+  {
+   "n": 6,
+   "title": "Land That Grows",
+   "line": "With Delhi NCR Agents",
+   "portal": null
+  }
+ ],
+ "slug": "mahagauri-properties",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "style": "fresh_monsoon",
+ "group_id": "S08-north-fresh_monsoon-g1",
+ "nameboard": "composited"
+}
