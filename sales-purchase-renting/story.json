@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Sales, Purchase, Renting"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Promise",
+   "line2": "Kept."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "For Those Who",
+   "line2": "Gave Us Everything."
+  }
+ ],
+ "client_display_name": "Sales, Purchase, Renting",
+ "headline_variant": "H1",
+ "hero_weight_kb": 603,
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 98111 35903",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Miles apart, close at heart",
+   "n": 1,
+   "portal": "laptop screen",
+   "title": "The Video Call"
+  },
+  {
+   "line": "Mother at the window",
+   "n": 2,
+   "portal": "window",
+   "title": "The Old House"
+  },
+  {
+   "line": "A home for his parents",
+   "n": 3,
+   "portal": "project model gate",
+   "title": "Choosing for Them"
+  },
+  {
+   "line": "Parents arrive",
+   "n": 4,
+   "portal": "car windshield",
+   "title": "The Surprise Drive"
+  },
+  {
+   "line": "Father touches the wall",
+   "n": 5,
+   "portal": "puja/prayer-corner door",
+   "title": "Stepping In"
+  },
+  {
+   "line": "With Sales, Purchase, Renting",
+   "n": 6,
+   "portal": null,
+   "title": "Dinner Together"
+  }
+ ],
+ "slug": "sales-purchase-renting",
+ "story": "S04",
+ "story_name": "A Gift for Parents",
+ "style": "festive_lights",
+ "nameboard": "composited"
+}
