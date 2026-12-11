@@ -1,0 +1,91 @@
+{
+ "slug": "prila-properties",
+ "client_display_name": "PRILA PROPERTIES",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 81304 61187",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "cast": "west",
+ "style": "documentary_natural",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#7E8C6F"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S09-west-documentary_natural-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with PRILA PROPERTIES",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing.",
+   "sub": "Look Where the City Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity.",
+   "sub": "Decide With Clarity."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Comparing Options",
+   "line": "Calculator and papers"
+  },
+  {
+   "n": 2,
+   "title": "The Growth Map",
+   "line": "Where the city is going"
+  },
+  {
+   "n": 3,
+   "title": "The Site Visit",
+   "line": "New roads, new infrastructure"
+  },
+  {
+   "n": 4,
+   "title": "Clear Title",
+   "line": "Paperwork, checked twice"
+  },
+  {
+   "n": 5,
+   "title": "Years Later",
+   "line": "Roads and homes around it"
+  },
+  {
+   "n": 6,
+   "title": "Decide With Clarity",
+   "line": "With PRILA PROPERTIES"
+  }
+ ],
+ "hero_weight_kb": 558,
+ "scene_sizes_kb": {
+  "s1": 73,
+  "s2": 70,
+  "s3": 93,
+  "s4": 104,
+  "s5": 112,
+  "s6": 102
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v2 kept: laptop large centre-left, son's face grazes paste zone; v1 worse (laptop centre-right, parents' faces in zone); comp1 paste sits inside the laptop screen, reads clean",
+  "s2-v2 kept: tablet huge centre-right, man's face grazes paste left edge; v1 worse (tablet centre-left, wife's face in zone); comp2 paste sits inside the tablet, reads clean",
+  "pre-existing shared-group defects: s3 advisor's pointing hand inside central 50% (fingertip x~630, y~300); paste hides the hand in comp3, arm reads as pointing at the nested window; s3 is a side-angle windshield shot, portal still fills the centre; s5 wife's cheek edge ~44px + left-hand fingertips ~74px marginally cross the paste boundary (accepted class)"
+ ]
+}
