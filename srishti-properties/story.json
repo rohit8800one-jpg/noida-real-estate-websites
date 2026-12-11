@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Step Into Your Future",
+   "line2": "with Srishti Properties"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Land That Grows",
+   "line2": "With You."
+  }
+ ],
+ "client_display_name": "Srishti Properties",
+ "headline_variant": "H5",
+ "hero_weight_kb": 728,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 73038 79005",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Bored kids in the back seat",
+   "n": 1,
+   "portal": "car windshield",
+   "title": "Stuck in Traffic"
+  },
+  {
+   "line": "Green fields ahead",
+   "n": 2,
+   "portal": "side-view mirror",
+   "title": "The Highway Opens"
+  },
+  {
+   "line": "Soil in their hands",
+   "n": 3,
+   "portal": "wooden plot gate",
+   "title": "Our Plot"
+  },
+  {
+   "line": "Planted together",
+   "n": 4,
+   "portal": "plot marker board",
+   "title": "First Sapling"
+  },
+  {
+   "line": "Bonfire and cots",
+   "n": 5,
+   "portal": "telescope eyepiece",
+   "title": "Under the Stars"
+  },
+  {
+   "line": "With Srishti Properties",
+   "n": 6,
+   "portal": null,
+   "title": "Land That Grows"
+  }
+ ],
+ "slug": "srishti-properties",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "style": "festive_lights",
+ "nameboard": "composited"
+}
