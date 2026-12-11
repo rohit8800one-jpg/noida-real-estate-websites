@@ -1,0 +1,80 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Nivesh Bhumi"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Our First",
+   "line2": "Home."
+  }
+ ],
+ "client_display_name": "Nivesh Bhumi",
+ "headline_variant": "H2",
+ "hero_weight_kb": 511,
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 98100 38438",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A layout on a notepad",
+   "n": 1,
+   "portal": "notepad sketch",
+   "title": "Sketching Dreams"
+  },
+  {
+   "line": "Holding hands, planning ahead",
+   "n": 2,
+   "portal": "tablet screen",
+   "title": "The Loan Desk"
+  },
+  {
+   "line": "One window, highlighted",
+   "n": 3,
+   "portal": "highlighted unit window on the board",
+   "title": "Choosing Our Unit"
+  },
+  {
+   "line": "A key tied with a ribbon",
+   "n": 4,
+   "portal": "front door",
+   "title": "The Ribbon Key"
+  },
+  {
+   "line": "Sweets and a lamp",
+   "n": 5,
+   "portal": "bedroom window",
+   "title": "Across the Threshold"
+  },
+  {
+   "line": "With Nivesh Bhumi",
+   "n": 6,
+   "portal": null,
+   "title": "Our First Home"
+  }
+ ],
+ "slug": "nivesh-bhumi",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "style": "festive_lights",
+ "group_id": "S03-north-festive_lights-g2",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "nameboard": "composited"
+}
