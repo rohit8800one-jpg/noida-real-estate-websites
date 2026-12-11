@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Propbricks Realtors",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Promise",
+   "line2": "Kept.",
+   "sub": "A Promise Kept."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "For Those Who",
+   "line2": "Gave Us Everything.",
+   "sub": "For Those Who Gave Us Everything."
+  }
+ ],
+ "client_display_name": "Propbricks Realtors",
+ "headline_variant": "H2",
+ "hero_weight_kb": 550,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 96712 40628",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Call",
+   "line": "Home, miles away",
+   "portal": "laptop screen (phone substituted)"
+  },
+  {
+   "n": 2,
+   "title": "The Old House",
+   "line": "Mother at the window",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Choosing for Them",
+   "line": "A home picked with love",
+   "portal": "project model gate"
+  },
+  {
+   "n": 4,
+   "title": "The Surprise Drive",
+   "line": "Parents arrive",
+   "portal": "car windshield"
+  },
+  {
+   "n": 5,
+   "title": "Stepping In",
+   "line": "Father touches the wall",
+   "portal": "puja/prayer-corner door"
+  },
+  {
+   "n": 6,
+   "title": "Dinner Together",
+   "line": "With Propbricks Realtors",
+   "portal": null
+  }
+ ],
+ "slug": "propbricks-realtors",
+ "story": "S04",
+ "story_name": "A Gift for Parents",
+ "style": "documentary_natural",
+ "group_id": "S04-north-documentary_natural-g1",
+ "nameboard": "composited"
+}

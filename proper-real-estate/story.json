@@ -1,0 +1,78 @@
+{
+ "slug": "proper-real-estate",
+ "client_display_name": "Proper Real Estate",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H3",
+ "locked": true,
+ "phone": "+91 85272 73620",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Hari om properties"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Room for",
+   "line2": "Everyone."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Drawing",
+   "line": "A grandchild's big house",
+   "portal": "the drawing"
+  },
+  {
+   "n": 2,
+   "title": "The Plan Table",
+   "line": "Sheets spread, everyone talking",
+   "portal": "plan sheet"
+  },
+  {
+   "n": 3,
+   "title": "Into the Garden",
+   "line": "Running through the gate",
+   "portal": "garden gate"
+  },
+  {
+   "n": 4,
+   "title": "Moving Day",
+   "line": "Grandfather carries the heirloom",
+   "portal": "prayer/heirloom-corner door"
+  },
+  {
+   "n": 5,
+   "title": "Dinner Together",
+   "line": "Three generations, one table",
+   "portal": "dining-room window"
+  },
+  {
+   "n": 6,
+   "title": "Terrace at Dusk",
+   "line": "With Hari om properties",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 689,
+ "images_generated": 5,
+ "images_used": 4,
+ "images_wasted": 1,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S07-west-festive_lights-g1"
+}
