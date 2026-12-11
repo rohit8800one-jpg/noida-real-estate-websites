@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#7E8C6F",
+  "primary": "#101A35"
+ },
+ "cast": "west",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. The Social Haven Sector"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Coming",
+   "line2": "Home."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Rooted",
+   "line2": "Again."
+  }
+ ],
+ "client_display_name": "The Social Haven Sector",
+ "headline_variant": "H3",
+ "hero_weight_kb": 581,
+ "images_generated": 4,
+ "images_used": 2,
+ "images_wasted": 2,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "phone": "+91 99115 57596",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A property video on the phone",
+   "n": 1,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "Far From Home"
+  },
+  {
+   "line": "Sunrise over the city",
+   "n": 2,
+   "portal": "airplane window",
+   "title": "Descending Home"
+  },
+  {
+   "line": "The drive home",
+   "n": 3,
+   "portal": "car windshield",
+   "title": "Airport Hugs"
+  },
+  {
+   "line": "With the representative",
+   "n": 4,
+   "portal": "project gate",
+   "title": "Walking the Plot"
+  },
+  {
+   "line": "Paperwork, family approving",
+   "n": 5,
+   "portal": "laptop screen",
+   "title": "Handshake Day"
+  },
+  {
+   "line": "With The Social Haven Sector",
+   "n": 6,
+   "portal": null,
+   "title": "Rooted Again"
+  }
+ ],
+ "slug": "the-social-haven-sector",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "style": "documentary_natural"
+}
