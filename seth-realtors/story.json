@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#4E7D7A",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Seth Realtors"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Land That Grows",
+   "line2": "With You."
+  }
+ ],
+ "client_display_name": "Seth Realtors",
+ "headline_variant": "H2",
+ "hero_weight_kb": 792,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 70117 48354",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Bored kids in the back seat",
+   "n": 1,
+   "portal": "car windshield",
+   "title": "Stuck in Traffic"
+  },
+  {
+   "line": "Green fields ahead",
+   "n": 2,
+   "portal": "side-view mirror",
+   "title": "The Highway Opens"
+  },
+  {
+   "line": "Soil in their hands",
+   "n": 3,
+   "portal": "wooden plot gate",
+   "title": "Our Plot"
+  },
+  {
+   "line": "Planted together",
+   "n": 4,
+   "portal": "plot marker board",
+   "title": "First Sapling"
+  },
+  {
+   "line": "Bonfire and cots",
+   "n": 5,
+   "portal": "telescope eyepiece",
+   "title": "Under the Stars"
+  },
+  {
+   "line": "With Seth Realtors",
+   "n": 6,
+   "portal": "nameboard",
+   "title": "Land That Grows"
+  }
+ ],
+ "slug": "seth-realtors",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "style": "fresh_monsoon",
+ "nameboard": "composited"
+}
