@@ -1,0 +1,78 @@
+{
+ "slug": "square-meters-realtors",
+ "client_display_name": "Square Meters Realtors",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "cast": "west",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 97174 52701",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Square Meters Realtors"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Our First",
+   "line2": "Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Sketching Dreams",
+   "line": "A layout on a notepad",
+   "portal": "notepad sketch"
+  },
+  {
+   "n": 2,
+   "title": "The Loan Desk",
+   "line": "Holding hands, planning ahead",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 3,
+   "title": "Choosing Our Unit",
+   "line": "The highlighted window",
+   "portal": "the highlighted unit window on the board"
+  },
+  {
+   "n": 4,
+   "title": "The Keys",
+   "line": "Ribbon-tied, finally ours",
+   "portal": "front door"
+  },
+  {
+   "n": 5,
+   "title": "Crossing the Threshold",
+   "line": "Sweets and a lamp",
+   "portal": "bedroom window"
+  },
+  {
+   "n": 6,
+   "title": "Our First Home",
+   "line": "With Square Meters Realtors",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 452,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S03-west-golden_hour_cinematic-g1"
+}
