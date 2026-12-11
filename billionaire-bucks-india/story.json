@@ -1,0 +1,78 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Step Into Your Future",
+   "line2": "with Billionaire Bucks India"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "She Made",
+   "line2": "a Promise."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "A Home in Her",
+   "line2": "Mother's Name."
+  }
+ ],
+ "client_display_name": "Billionaire Bucks India",
+ "group_id": "S05-hindi_belt-soft_morning_pastel-g1",
+ "headline_variant": "H5",
+ "hero_weight_kb": 464,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "phone": "+91 89889 80088",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Her mother's photo by the monitor",
+   "n": 1,
+   "portal": "photo frame",
+   "title": "Late Nights"
+  },
+  {
+   "line": "A flashback in lamplight",
+   "n": 2,
+   "portal": "window",
+   "title": "The Sewing Machine"
+  },
+  {
+   "line": "Her name on the papers",
+   "n": 3,
+   "portal": "laptop screen",
+   "title": "Signing Alone"
+  },
+  {
+   "line": "A small box, a big promise",
+   "n": 4,
+   "portal": "key-box lid opening",
+   "title": "The Key Box"
+  },
+  {
+   "line": "Hand in hand",
+   "n": 5,
+   "portal": "front door",
+   "title": "Mother Walks In"
+  },
+  {
+   "line": "With Billionaire Bucks India",
+   "n": 6,
+   "portal": null,
+   "title": "Her Mother's Kitchen"
+  }
+ ],
+ "slug": "billionaire-bucks-india",
+ "story": "S05",
+ "story_name": "The Daughter's Promise",
+ "style": "soft_morning_pastel"
+}
