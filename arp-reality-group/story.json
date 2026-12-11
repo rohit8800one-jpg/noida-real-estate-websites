@@ -1,0 +1,78 @@
+{
+ "slug": "arp-reality-group",
+ "client_display_name": "ARP Reality Group",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 83680 87772",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with ARP Reality Group"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Room for",
+   "line2": "Everyone."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Drawing",
+   "line": "A grandchild's big house",
+   "portal": "the drawing"
+  },
+  {
+   "n": 2,
+   "title": "The Plan Table",
+   "line": "Sheets spread, everyone talking",
+   "portal": "plan sheet"
+  },
+  {
+   "n": 3,
+   "title": "Into the Garden",
+   "line": "Running through the gate",
+   "portal": "garden gate"
+  },
+  {
+   "n": 4,
+   "title": "Moving Day",
+   "line": "Grandfather carries the heirloom",
+   "portal": "prayer/heirloom-corner door"
+  },
+  {
+   "n": 5,
+   "title": "Dinner Together",
+   "line": "Three generations, one table",
+   "portal": "dining-room window"
+  },
+  {
+   "n": 6,
+   "title": "Terrace at Dusk",
+   "line": "With ARP Reality Group",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 758,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S07-west-festive_lights-g2"
+}
