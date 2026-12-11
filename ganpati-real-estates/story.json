@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Ganpati Real Estates"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Yours.",
+   "line2": "Finally."
+  }
+ ],
+ "client_display_name": "Ganpati Real Estates",
+ "headline_variant": "H1",
+ "hero_weight_kb": 438,
+ "images_generated": 6,
+ "images_used": 2,
+ "images_wasted": 4,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "phone": "+91 99993 29817",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Studying under a single bulb",
+   "n": 1,
+   "portal": "room window with distant city lights",
+   "title": "One Small Bulb"
+  },
+  {
+   "line": "A message that changed everything",
+   "n": 2,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "First Result"
+  },
+  {
+   "line": "Saving, rupee by rupee",
+   "n": 3,
+   "portal": "laptop screen showing a savings milestone",
+   "title": "Night Shifts"
+  },
+  {
+   "line": "Parents beside him, proud",
+   "n": 4,
+   "portal": "project's main gate arch",
+   "title": "The Site"
+  },
+  {
+   "line": "Blessings and paperwork",
+   "n": 5,
+   "portal": "key in an open palm",
+   "title": "Signing Day"
+  },
+  {
+   "line": "With Ganpati Real Estates",
+   "n": 6,
+   "portal": null,
+   "title": "Yours. Finally."
+  }
+ ],
+ "slug": "ganpati-real-estates",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "style": "soft_morning_pastel"
+}
