@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with S3S Bhoomi Developers",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early.",
+   "sub": "Own It Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules.",
+   "sub": "Your Place. Your Rules."
+  }
+ ],
+ "client_display_name": "S3S Bhoomi Developers",
+ "headline_variant": "H1",
+ "hero_weight_kb": 455,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 97178 85982",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "First Salary",
+   "line": "The message that changed it",
+   "portal": "laptop screen (phone substituted)"
+  },
+  {
+   "n": 2,
+   "title": "The Shared Room",
+   "line": "Roommates and chaos",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "The Show Flat",
+   "line": "Imagining it furnished",
+   "portal": "mirror in the show flat"
+  },
+  {
+   "n": 4,
+   "title": "The Video Call",
+   "line": "Proud parents, live",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 5,
+   "title": "Own Door, Own Keys",
+   "line": "The selfie moment",
+   "portal": "front door"
+  },
+  {
+   "n": 6,
+   "title": "Housewarming",
+   "line": "With S3S Bhoomi Developers",
+   "portal": null
+  }
+ ],
+ "slug": "s3s-bhoomi-developers",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "style": "documentary_natural",
+ "group_id": "S11-north-documentary_natural-g1",
+ "nameboard": "composited"
+}
