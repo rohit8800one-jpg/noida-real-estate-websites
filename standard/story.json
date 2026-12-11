@@ -1,0 +1,78 @@
+{
+ "slug": "standard",
+ "client_display_name": "Standard",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "cast": "west",
+ "style": "fresh_monsoon",
+ "headline_variant": "H2",
+ "locked": true,
+ "phone": "+91 98701 37055",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Standard"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Yours.",
+   "line2": "Finally."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "One Small Room",
+   "line": "Studying under one bulb",
+   "portal": "room window with distant city lights"
+  },
+  {
+   "n": 2,
+   "title": "The First Win",
+   "line": "A result worth framing",
+   "portal": "phone screen"
+  },
+  {
+   "n": 3,
+   "title": "Night Shifts",
+   "line": "Saving, month by month",
+   "portal": "laptop screen showing a savings milestone"
+  },
+  {
+   "n": 4,
+   "title": "The Site Visit",
+   "line": "Proud parents beside him",
+   "portal": "project's main gate arch"
+  },
+  {
+   "n": 5,
+   "title": "Signing Day",
+   "line": "Papers, blessings, a key",
+   "portal": "key in an open palm"
+  },
+  {
+   "n": 6,
+   "title": "Yours, Finally",
+   "line": "With Standard",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 647,
+ "images_generated": 7,
+ "images_used": 5,
+ "images_wasted": 2,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S02-west-fresh_monsoon-g1"
+}
