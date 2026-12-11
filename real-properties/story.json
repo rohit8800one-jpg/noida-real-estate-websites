@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Real properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small.",
+   "sub": "Every Dream Starts Small."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Yours.",
+   "line2": "Finally.",
+   "sub": "Yours. Finally."
+  }
+ ],
+ "client_display_name": "Real properties",
+ "headline_variant": "H3",
+ "hero_weight_kb": 488,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 75181 59742",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Small Room, Big Dreams",
+   "line": "Studying under one bulb",
+   "portal": "room window with distant city lights"
+  },
+  {
+   "n": 2,
+   "title": "First Success",
+   "line": "A result worth celebrating",
+   "portal": "laptop screen (phone substituted)"
+  },
+  {
+   "n": 3,
+   "title": "Night Shift",
+   "line": "Saving, one night at a time",
+   "portal": "laptop screen showing a savings milestone"
+  },
+  {
+   "n": 4,
+   "title": "The Site Visit",
+   "line": "Proud parents at the gate",
+   "portal": "project's main gate arch"
+  },
+  {
+   "n": 5,
+   "title": "The Promise Signed",
+   "line": "Papers signed, blessings given",
+   "portal": "key in an open palm"
+  },
+  {
+   "n": 6,
+   "title": "Yours, Finally",
+   "line": "With Real properties",
+   "portal": null
+  }
+ ],
+ "slug": "real-properties",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "style": "soft_morning_pastel",
+ "group_id": "S02-north-soft_morning_pastel-g1",
+ "nameboard": "composited"
+}

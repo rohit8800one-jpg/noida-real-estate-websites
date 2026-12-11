@@ -1,0 +1,91 @@
+{
+ "slug": "real-estate-consultants-in-noida",
+ "client_display_name": "Real Estate Consultants in Noida",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 76692 41525",
+ "story": "S10",
+ "story_name": "The Growing Family",
+ "cast": "west",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S10-west-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Real Estate Consultants in Noida",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Little One",
+   "line2": "Is Coming.",
+   "sub": "A Little One Is Coming."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Room to",
+   "line2": "Grow.",
+   "sub": "Room to Grow."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Painting the Tiny Room",
+   "line": "A little one is coming"
+  },
+  {
+   "n": 2,
+   "title": "The Squeezed Crib",
+   "line": "No room to grow"
+  },
+  {
+   "n": 3,
+   "title": "The Sample Flat",
+   "line": "Hand on the belly"
+  },
+  {
+   "n": 4,
+   "title": "Booking Day",
+   "line": "Balloons and sweets"
+  },
+  {
+   "n": 5,
+   "title": "The Nursery",
+   "line": "Her own room"
+  },
+  {
+   "n": 6,
+   "title": "First Steps",
+   "line": "With Real Estate Consultants in Noida"
+  }
+ ],
+ "hero_weight_kb": 475,
+ "scene_sizes_kb": {
+  "s1": 68,
+  "s2": 80,
+  "s3": 74,
+  "s4": 89,
+  "s5": 76,
+  "s6": 87
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Noida deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named-truncated",
+ "defects": [
+  "s1-v2 kept: ultrasound frame large centre-left, wife's face grazes paste zone; v1 worse (frame small right, husband's face in zone); comp1 paste sits inside the ultrasound frame, reads clean",
+  "s2-v2 kept: window large centre-right, husband's face grazes paste zone; v1 worse (window bottom-left, wife's face in zone); comp2 paste sits inside the window, reads clean",
+  "pre-existing shared-group defect: AI-drawn portal door frames in s3 (and nursery doorway in s5) render slightly narrower than the exact 50% paste, so the paste edge crosses the door posts and a soft feathered rectangle edge is visible in still frames"
+ ]
+}
