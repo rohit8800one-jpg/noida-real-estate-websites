@@ -1,0 +1,79 @@
+{
+ "brand": {
+  "accent": "#4E7D7A",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Chauhan Associates"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Room for",
+   "line2": "Everyone."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof."
+  }
+ ],
+ "client_display_name": "Chauhan Associates",
+ "headline_variant": "H3",
+ "hero_weight_kb": 771,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 copied from shared group S07-hindi_belt-fresh_monsoon-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "phone": "+91 99906 92906",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A big house, drawn small",
+   "n": 1,
+   "portal": "the drawing",
+   "title": "The Drawing"
+  },
+  {
+   "line": "Everyone around the table",
+   "n": 2,
+   "portal": "plan sheet",
+   "title": "Plan Sheets"
+  },
+  {
+   "line": "Running through the gate",
+   "n": 3,
+   "portal": "garden gate",
+   "title": "Into the Garden"
+  },
+  {
+   "line": "Grandfather carries the heirloom",
+   "n": 4,
+   "portal": "prayer/heirloom-corner door",
+   "title": "Moving Day"
+  },
+  {
+   "line": "Three generations",
+   "n": 5,
+   "portal": "dining-room window",
+   "title": "Dinner Table"
+  },
+  {
+   "line": "With Chauhan Associates",
+   "n": 6,
+   "portal": null,
+   "title": "Kites at Dusk"
+  }
+ ],
+ "slug": "chauhan-associates-real-estate-experts-in-noida-ncr",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "style": "fresh_monsoon",
+ "group_id": "S07-hindi_belt-fresh_monsoon-g1",
+ "city": "Noida",
+ "state": "Uttar Pradesh"
+}

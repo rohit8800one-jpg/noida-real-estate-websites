@@ -8,7 +8,7 @@
   {
    "label": "01 \u00b7 The Dream",
    "line1": "Find Your Dream Home",
-   "line2": "with Explore Your Property ( EYP"
+   "line2": "with Explore Your Property"
   },
   {
    "label": "02 \u00b7 The Decision",
@@ -21,7 +21,7 @@
    "line2": "One Roof."
   }
  ],
- "client_display_name": "Explore Your Property ( EYP",
+ "client_display_name": "Explore Your Property",
  "headline_variant": "H1",
  "hero_weight_kb": 715,
  "images_generated": 4,
@@ -63,7 +63,7 @@
    "title": "Dinner Table"
   },
   {
-   "line": "With Explore Your Property ( EYP",
+   "line": "With Explore Your Property",
    "n": 6,
    "portal": null,
    "title": "Kites at Dusk"
