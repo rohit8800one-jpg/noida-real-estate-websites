@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find Buyers — Home Consultant — Homes in Noida, Gurugram — Homes in Noida, Noida</title>
+<style>*{box-sizing:border-box;font-family:system-ui,sans-serif}body{margin:0;background:#0d1420;color:#fff;padding:20px}
+.card{background:#16202f;border:1px solid #c9a227;border-radius:16px;padding:24px;max-width:600px;margin:auto}
+h1{color:#e8c766;margin:0 0 6px}.sub{color:#b8c4d6;margin-bottom:16px}
+input{width:100%;padding:14px;border-radius:10px;border:1px solid #2a3a52;background:#0d1420;color:#fff;font-size:16px}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:12px;background:#c9a227;color:#0d1420;font-size:17px;font-weight:700;margin-top:12px;cursor:pointer}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.tab{padding:13px;border-radius:10px;border:1px solid #c9a227;background:transparent;color:#e8c766;font-weight:700;cursor:pointer}
+.tab.on{background:#c9a227;color:#0d1420}
+.row{background:#0d1420;border:1px solid #2a3a52;border-radius:12px;padding:14px;margin:10px 0}
+.name{font-weight:700;font-size:17px}.meta{color:#b8c4d6;font-size:14px;margin-top:3px}
+.tag{display:inline-block;background:#2456a6;color:#fff;border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700}
+.tagv{background:#1e7d46}.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.act{text-align:center;padding:11px;border-radius:10px;text-decoration:none;font-weight:700}
+.call{background:#c9a227;color:#0d1420}.wa{background:#25d366;color:#062b16}
+.note{color:#b8c4d6;font-size:14px;line-height:1.6}</style></head><body><div class="card" id="app"></div>
+<script>
+const owners=[["Saurabh Diamonds Sector 18", "Sector 18", "8527735227"], ["Kisna Diamond Jewellery", "Mansarovar Complex, Sector 18", "8655884962"], ["Gandaram Jewellers", "Sector 18", "9971860452"], ["Krishna Jewellers", "Sector 18", "9818307440"], ["Fortis Hospital Noida", "Vishwakarma Rd", "8447711114"], ["Noida Multispeciality Hospital", "Mamura, Sector 62", "8495954949"], ["Jeevan Hospital", "Sector 62", "9891620703"], ["Metro Multispeciality Hospital", "Sector 62", "8447666333"], ["Jeevan Sparsh Hospital", "Sector 62", "8700205293"], ["Dr Rana General Hospital", "Sector 62", "9711832023"], ["Mahindra Koncept Automobiles", "Sector 63", "7290055628"], ["Kia Lohia Kia Sector 63", "Sector 63 Rd", "8929257777"], ["TATA.CARS Sagar Motors", "Sector 63", "9167618168"], ["Capital Hyundai Sector 63", "Sector 63", "9999489444"], ["Kay Dee Electronics", "Sector 18", "8750044355"], ["Electronics Mart Noida", "Sector 18", "9154195161"], ["Ankur Electricals", "Sector 18", "9811524400"], ["LG Showroom Sector 18", "Sector 18", "8285666888"], ["New Rhythm House", "Sector 18", "9810899814"], ["Croma Mall Of India", "DLF Mall of India", "9311146725"]];
+let tab='own';
+function login(){document.getElementById('app').innerHTML=
+'<h1>🔍 Find Buyers</h1><div class="sub">Home Consultant — Homes in Noida, Gurugram — Homes in Noida · Noida<br>View buyers and leading business owners in your area.</div>'+
+'<input id="pw" type="password" placeholder="Password"><button class="btn" onclick="check()">View Buyers →</button>'}
+function check(){if(document.getElementById('pw').value=='leadsmind2026')show();else alert('Incorrect password');}
+function show(){
+ let body='';
+ if(tab=='own'){
+  body=owners.map(x=>'<div class="row"><span class="tag">POTENTIAL BUYER</span><div class="name">'+x[0]+'</div>'+
+  '<div class="meta">📍 '+x[1]+', Noida</div><div class="meta">📞 +91 '+x[2]+'</div>'+
+  '<div class="acts"><a class="act call" href="tel:+91'+x[2]+'">📞 Call</a>'+
+  '<a class="act wa" href="https://wa.me/91'+x[2]+'" target="_blank">💬 WhatsApp</a></div></div>').join('');
+ }else{
+  body='<div class="row"><span class="tag tagv">VERIFIED BUYERS</span><div class="note" style="margin-top:10px">Verified buyers who have shown interest in properties on Instagram and Facebook are added here daily, with name, area, budget and contact details. Paid clients are connected with these buyers directly.</div></div>';
+ }
+ document.getElementById('app').innerHTML=
+ '<h1>🔍 Find Buyers — Noida</h1><div class="sub">Exclusive list for Home Consultant — Homes in Noida, Gurugram — Homes in Noida</div>'+
+ '<div class="tabs"><button class="tab '+(tab=='ver'?'on':'')+'" onclick="tab=\'ver\';show()">🔥 Verified Buyers</button>'+
+ '<button class="tab '+(tab=='own'?'on':'')+'" onclick="tab=\'own\';show()">🏪 Potential Buyers</button></div>'+body;}
+login();
+</script></body></html>
